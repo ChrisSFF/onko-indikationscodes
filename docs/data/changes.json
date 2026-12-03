@@ -1,1 +1,761 @@
-[]
+[
+ {
+  "date": "2026-12-03",
+  "added": [
+   {
+    "code": "17646.01",
+    "brand": "Actonel Wochentablette",
+    "short": "Zur Behandlung von dokumentierter Osteoporose.",
+    "group": null
+   },
+   {
+    "code": "21966.01",
+    "brand": "Adzynma",
+    "short": "ADZYNMA ist eine Enzymersatztherapie (EET) zur",
+    "group": null
+   },
+   {
+    "code": "21692.03",
+    "brand": "Alhemo",
+    "short": "Patienten mit schwerer Hämophilie B ohne Hemmkörper",
+    "group": "Hämatologie – Hämostatika / Gerinnungsfaktoren"
+   },
+   {
+    "code": "22216.01",
+    "brand": "Atozet (PI-Eurim)",
+    "short": "Die Vergütung erfolgt bei: - Patienten mit hohem Risiko gemäss AGLA-Risikokategorie, die den LDL-Zielwert <1.8 mmol/l und eine LDL-Senkung um 50% mit einem …",
+    "group": null
+   },
+   {
+    "code": "22163.01",
+    "brand": "Byooviz",
+    "short": "Für die Behandlung der exsudativen (feuchten) altersbezogenen Makuladegeneration (AMD), eines Visusverlustes durch ein Diabetisches Makulaödem (DME) oder …",
+    "group": null
+   },
+   {
+    "code": "21651.05",
+    "brand": "Calquence",
+    "short": "1L chronisch lymphatische Leukämie, uIGHV (CLL, Kombinationstherapie)",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "19229.01",
+    "brand": "Cimzia AutoClicks",
+    "short": "Aktive rheumatoide Arthritis",
+    "group": null
+   },
+   {
+    "code": "19229.02",
+    "brand": "Cimzia AutoClicks",
+    "short": "Aktive Psoriasis-Arthritis",
+    "group": null
+   },
+   {
+    "code": "19229.03",
+    "brand": "Cimzia AutoClicks",
+    "short": "Aktiver Morbus Crohn",
+    "group": null
+   },
+   {
+    "code": "19229.04",
+    "brand": "Cimzia AutoClicks",
+    "short": "Aktive Spondyloarthritis (SpA)/ schwere Ankylosierende Spondylitis (AS)",
+    "group": null
+   },
+   {
+    "code": "19229.05",
+    "brand": "Cimzia AutoClicks",
+    "short": "Schwere Plaque-Psoriasis",
+    "group": null
+   },
+   {
+    "code": "21781.01",
+    "brand": "Ebvallo Injektionsdispersion",
+    "short": "EBVALLO wird vergütet als Monotherapie für die",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20710.01",
+    "brand": "Ezetimib Sandoz",
+    "short": "Die Vergütung erfolgt bei: - Patienten mit hohem Risiko gemäss AGLA-Risikokategorie, die den LDL-Zielwert <1.8 mmol/l und eine LDL-Senkung um 50% mit einem …",
+    "group": null
+   },
+   {
+    "code": "18012.01",
+    "brand": "Gonal-f",
+    "short": "Wird zur Stimulierung der Spermatogenese bei Männern, die an hypogonadotropem Hypogonadismus leiden, vergütet.",
+    "group": null
+   },
+   {
+    "code": "22029.01",
+    "brand": "Hetronifly",
+    "short": "SCLC HETRONIFLY ist vergütet in Kombination mit Carboplatin und Etoposid für die Erstlinientherapie von Patienten mit fortgeschrittenem kleinzelligem …",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "22210.01",
+    "brand": "Junod",
+    "short": "Behandlung der Osteoporose bei postmenopausalen Frauen (Reduktion um mehr als 2,5 Standard-Abweichungen bei der Osteodensitometrie oder bei Fraktur). …",
+    "group": "Onkologie – Supportiv (Denosumab)"
+   },
+   {
+    "code": "21398.17",
+    "brand": "Lenalidomid Accord",
+    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "group": "Hämatologie – Immunmodulatoren (IMiDs)"
+   },
+   {
+    "code": "21377.17",
+    "brand": "Lenalidomid BMS",
+    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "group": "Hämatologie – Immunmodulatoren (IMiDs)"
+   },
+   {
+    "code": "21420.17",
+    "brand": "Lenalidomid Devatis",
+    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "group": "Hämatologie – Immunmodulatoren (IMiDs)"
+   },
+   {
+    "code": "21312.17",
+    "brand": "Lenalidomid Sandoz",
+    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "group": "Hämatologie – Immunmodulatoren (IMiDs)"
+   },
+   {
+    "code": "21384.17",
+    "brand": "Lenalidomid Spirig HC",
+    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "group": "Hämatologie – Immunmodulatoren (IMiDs)"
+   },
+   {
+    "code": "21626.17",
+    "brand": "Lenalidomid Viatris",
+    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "group": "Hämatologie – Immunmodulatoren (IMiDs)"
+   },
+   {
+    "code": "21381.17",
+    "brand": "Lenalidomid Zentiva",
+    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "group": "Hämatologie – Immunmodulatoren (IMiDs)"
+   },
+   {
+    "code": "21379.17",
+    "brand": "Lenalidomid-Teva",
+    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "group": "Hämatologie – Immunmodulatoren (IMiDs)"
+   },
+   {
+    "code": "17079.04",
+    "brand": "MabThera",
+    "short": "Kombination",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21401.02",
+    "brand": "Minjuvi",
+    "short": "2L+ Follikuläres Lymphom (FL) in Kombination mit Lenalidomid und Rituximab intravenös",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20850.01",
+    "brand": "Ovaleap",
+    "short": "Wird zur Stimulierung der Spermatogenese bei Männern, die an hypogonadotropem Hypogonadismus leiden, vergütet.",
+    "group": null
+   },
+   {
+    "code": "20850.XX",
+    "brand": "Ovaleap",
+    "short": "Austausch Referenzpräparat/Biosimilar",
+    "group": null
+   },
+   {
+    "code": "22212.01",
+    "brand": "Paclitaxel-Albumin Zentiva Parenteral",
+    "short": "Adenokarzinom des Pankreas",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "22212.02",
+    "brand": "Paclitaxel-Albumin Zentiva Parenteral",
+    "short": "Behandlung des metastasierenden Mammakarzinoms Nach vorgängiger Kostengutsprache durch den Krankenversicherer nach vorgängiger Konsultation des …",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20706.01",
+    "brand": "Parsabiv",
+    "short": "Zur Behandlung von sekundärem Hyperparathyreoidismus bei hämodialysepflichtigen Patienten mit Parathormon-Ausgangswerten von über 300 pg/ml. Die …",
+    "group": null
+   },
+   {
+    "code": "17708.01",
+    "brand": "Puregon",
+    "short": "Wird zur Stimulierung der Spermatogenese bei Männern, die an hypogonadotropem Hypogonadismus leiden, vergütet.",
+    "group": null
+   },
+   {
+    "code": "22059.04",
+    "brand": "Pyzchiva",
+    "short": "Colitis ulcerosa",
+    "group": null
+   },
+   {
+    "code": "22059.XX",
+    "brand": "Pyzchiva",
+    "short": "Austausch Referenzpräparat/Biosimilar",
+    "group": null
+   },
+   {
+    "code": "22060.04",
+    "brand": "Pyzchiva",
+    "short": "Colitis ulcerosa",
+    "group": null
+   },
+   {
+    "code": "22060.XX",
+    "brand": "Pyzchiva",
+    "short": "Austausch Referenzpräparat/Biosimilar",
+    "group": null
+   },
+   {
+    "code": "21996.01",
+    "brand": "Qalsody",
+    "short": "Die Vergütung bedarf der Kostengutsprache durch den Krankenversicherer nach vorgängiger Konsultation des Vertrauensarztes. Die Erteilung der …",
+    "group": null
+   },
+   {
+    "code": "22188.01",
+    "brand": "Ranivisio",
+    "short": "Für die Behandlung der exsudativen (feuchten) altersbezogenen Makuladegeneration (AMD), eines Visusverlustes durch ein Diabetisches Makulaödem (DME) oder …",
+    "group": null
+   },
+   {
+    "code": "18541.17",
+    "brand": "Revlimid",
+    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "group": "Hämatologie – Immunmodulatoren (IMiDs)"
+   },
+   {
+    "code": "20820.04",
+    "brand": "Rixathon",
+    "short": "Kombination",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21862.04",
+    "brand": "Ruxience",
+    "short": "Kombination",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "16811.01",
+    "brand": "Sandimmun",
+    "short": "Transplantationen.",
+    "group": null
+   },
+   {
+    "code": "16302.01",
+    "brand": "Sandimmun Neoral Caps",
+    "short": "Transplantationen.",
+    "group": null
+   },
+   {
+    "code": "16302.02",
+    "brand": "Sandimmun Neoral Caps",
+    "short": "Schwere sowie seltene immunologische Erkrankungen, die auf die konventionelle Therapie nicht angesprochen haben oder bei welchen diese Therapie schwere …",
+    "group": null
+   },
+   {
+    "code": "16303.01",
+    "brand": "Sandimmun Neoral Trink",
+    "short": "Transplantationen.",
+    "group": null
+   },
+   {
+    "code": "16303.02",
+    "brand": "Sandimmun Neoral Trink",
+    "short": "Schwere sowie seltene immunologische Erkrankungen, die auf die konventionelle Therapie nicht angesprochen haben oder bei welchen diese Therapie schwere …",
+    "group": null
+   },
+   {
+    "code": "22090.04",
+    "brand": "Steqeyma",
+    "short": "Colitis ulcerosa",
+    "group": null
+   },
+   {
+    "code": "22090.XX",
+    "brand": "Steqeyma",
+    "short": "Austausch Referenzpräparat/Biosimilar",
+    "group": null
+   },
+   {
+    "code": "22091.04",
+    "brand": "Steqeyma",
+    "short": "Colitis ulcerosa",
+    "group": null
+   },
+   {
+    "code": "22091.XX",
+    "brand": "Steqeyma",
+    "short": "Austausch Referenzpräparat/Biosimilar",
+    "group": null
+   },
+   {
+    "code": "21472.01",
+    "brand": "Sylvant",
+    "short": "Wird zur",
+    "group": null
+   },
+   {
+    "code": "21472.XX",
+    "brand": "Sylvant",
+    "short": "Die Therapie bedarf der Kostengutsprache durch den Krankenversicherer nach vorgängiger Konsultation des Vertrauensarztes. Eine Kostengutsprache hat den …",
+    "group": null
+   },
+   {
+    "code": "22142.01",
+    "brand": "Ticagrelor Devatis",
+    "short": "In Kombination mit Acetylsalicylsäure (ASS) zur Prävention thrombotischer Ereignisse (kardiovaskulärer Tod, Myokardinfarkt, Schlaganfall) bei Patienten mit …",
+    "group": null
+   },
+   {
+    "code": "20310.01",
+    "brand": "Trulicity",
+    "short": "Zur Behandlung von erwachsenen Patienten mit einem Typ 2 Diabetes mellitus in Kombination mit folgenden Therapieoptionen, wenn durch diese Antidiabetika …",
+    "group": null
+   },
+   {
+    "code": "20815.04",
+    "brand": "Truxima",
+    "short": "Kombination",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "22088.04",
+    "brand": "Ustekinumab Spirig HC",
+    "short": "Colitis ulcerosa",
+    "group": null
+   },
+   {
+    "code": "22088.XX",
+    "brand": "Ustekinumab Spirig HC",
+    "short": "Austausch Referenzpräparat/Biosimilar",
+    "group": null
+   },
+   {
+    "code": "22122.04",
+    "brand": "Ustekinumab Spirig HC",
+    "short": "Colitis ulcerosa",
+    "group": null
+   },
+   {
+    "code": "22122.XX",
+    "brand": "Ustekinumab Spirig HC",
+    "short": "Austausch Referenzpräparat/Biosimilar",
+    "group": null
+   },
+   {
+    "code": "22222.01",
+    "brand": "Valdoxan (PI-Eurim)",
+    "short": "Keine Kostenübernahme bei Patienten, die bei Therapiebeginn >= 65 Jahre alt sind und noch nie mit Agomelatin behandelt wurden.",
+    "group": null
+   },
+   {
+    "code": "21990.01",
+    "brand": "Varenicline Dalita",
+    "short": "Die Rauchentwöhnung mit",
+    "group": null
+   },
+   {
+    "code": "22146.01",
+    "brand": "Vitamin D3 Spirig HC",
+    "short": "Prophylaxe einer Rachitis während des ersten Lebensjahres, Therapie einer Rachitis oder Osteomalazie bei Kindern und Erwachsenen, Therapie bei …",
+    "group": null
+   },
+   {
+    "code": "22147.01",
+    "brand": "Vitamin D3 Spirig HC",
+    "short": "Zur Therapie bei nachgewiesenem schwerem",
+    "group": null
+   },
+   {
+    "code": "22069.04",
+    "brand": "Wezenla",
+    "short": "Colitis ulcerosa",
+    "group": null
+   },
+   {
+    "code": "22069.XX",
+    "brand": "Wezenla",
+    "short": "Austausch Referenzpräparat/Biosimilar",
+    "group": null
+   },
+   {
+    "code": "22124.04",
+    "brand": "Wezenla",
+    "short": "Colitis ulcerosa",
+    "group": null
+   },
+   {
+    "code": "22124.XX",
+    "brand": "Wezenla",
+    "short": "Austausch Referenzpräparat/Biosimilar",
+    "group": null
+   },
+   {
+    "code": "22125.04",
+    "brand": "Wezenla",
+    "short": "Colitis ulcerosa",
+    "group": null
+   },
+   {
+    "code": "22125.XX",
+    "brand": "Wezenla",
+    "short": "Austausch Referenzpräparat/Biosimilar",
+    "group": null
+   },
+   {
+    "code": "21479.01",
+    "brand": "Yuflyma",
+    "short": "Aktive rheumatoide Arthritis",
+    "group": null
+   },
+   {
+    "code": "21479.02",
+    "brand": "Yuflyma",
+    "short": "Aktive polyartikuläre juvenile idiopathische Arthritis bei Kindern und Jugendlichen im Alter von 4 bis 17 Jahren",
+    "group": null
+   },
+   {
+    "code": "21479.03",
+    "brand": "Yuflyma",
+    "short": "Aktiver Morbus Crohn",
+    "group": null
+   },
+   {
+    "code": "21479.04",
+    "brand": "Yuflyma",
+    "short": "Psoriasis-Arthritis",
+    "group": null
+   },
+   {
+    "code": "21479.05",
+    "brand": "Yuflyma",
+    "short": "Ankylosierende Spondylitis (Morbus Bechterew)",
+    "group": null
+   },
+   {
+    "code": "21479.06",
+    "brand": "Yuflyma",
+    "short": "Moderate bis schwere Colitis ulcerosa",
+    "group": null
+   },
+   {
+    "code": "21479.07",
+    "brand": "Yuflyma",
+    "short": "Schwere Plaque-Psoriasis Die Verschreibung von",
+    "group": null
+   },
+   {
+    "code": "21479.08",
+    "brand": "Yuflyma",
+    "short": "Aktive, mittelschwere bis schwere Hidradenitis suppurativa (Acne inversa) Die Verschreibung von",
+    "group": null
+   },
+   {
+    "code": "21479.XX",
+    "brand": "Yuflyma",
+    "short": "Austausch Referenzpräparat/Biosimilar",
+    "group": null
+   },
+   {
+    "code": "21480.04",
+    "brand": "Yuflyma",
+    "short": "Psoriasis-Arthritis",
+    "group": null
+   },
+   {
+    "code": "21480.05",
+    "brand": "Yuflyma",
+    "short": "Ankylosierende Spondylitis (Morbus Bechterew)",
+    "group": null
+   },
+   {
+    "code": "21480.06",
+    "brand": "Yuflyma",
+    "short": "Moderate bis schwere Colitis ulcerosa",
+    "group": null
+   },
+   {
+    "code": "21480.07",
+    "brand": "Yuflyma",
+    "short": "Schwere Plaque-Psoriasis Die Verschreibung von",
+    "group": null
+   },
+   {
+    "code": "21480.08",
+    "brand": "Yuflyma",
+    "short": "Aktive, mittelschwere bis schwere Hidradenitis suppurativa (Acne inversa) Die Verschreibung von",
+    "group": null
+   }
+  ],
+  "removed": [
+   {
+    "code": "21437.01",
+    "brand": "Tavneos",
+    "short": "ANCA-assoziierte Vaskulitis (schwer, aktiv), ergänzend zu Standardtherapie, max. 12 Monate",
+    "group": "Hämatologie – Komplementinhibitoren"
+   }
+  ],
+  "changed": [
+   {
+    "code": "19989.01",
+    "brand": "Adcetris",
+    "short": "Hodgkin-Lymphom Stadium IV, unbehandelt, Kombination mit Chemotherapie",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "19989.03",
+    "brand": "Adcetris",
+    "short": "PTCL CD30+, unbehandelt, Kombination mit Chemotherapie (CHP)",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "19989.05",
+    "brand": "Adcetris",
+    "short": "Kutane T-Zell-Lymphome (CTCL) CD30+, Monotherapie",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21692.01",
+    "brand": "Alhemo",
+    "short": "Patienten mit Hämophilie A mit Hemmkörpern",
+    "group": "Hämatologie – Hämostatika / Gerinnungsfaktoren"
+   },
+   {
+    "code": "21692.02",
+    "brand": "Alhemo",
+    "short": "Patienten mit Hämophilie B mit Hemmkörpern",
+    "group": "Hämatologie – Hämostatika / Gerinnungsfaktoren"
+   },
+   {
+    "code": "21692.XX",
+    "brand": "Alhemo",
+    "short": "Für alle Indikationen gelten folgende Vergütungsbedingungen",
+    "group": "Hämatologie – Hämostatika / Gerinnungsfaktoren"
+   },
+   {
+    "code": "18082.03",
+    "brand": "Avastin",
+    "short": "Nierenzellkarzinom",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "18082.04",
+    "brand": "Avastin",
+    "short": "Mammakarzinom",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21338.01",
+    "brand": "Enhertu",
+    "short": "HER2-positiver Brustkrebs",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21338.02",
+    "brand": "Enhertu",
+    "short": "HER2-positiver Brustkrebs (3L+)",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21338.03",
+    "brand": "Enhertu",
+    "short": "HER2-niedrig-exprimierender Brustkrebs (HER2-low Breast Cancer)",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21338.XX",
+    "brand": "Enhertu",
+    "short": "Nur nach vorgängiger Kostengutsprache durch den Krankenversicherer nach vorheriger Konsultation des Vertrauensarztes. Nur bis zur Progression der Krankheit …",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21174.01",
+    "brand": "Givlaari",
+    "short": "Zur Therapie von Erwachsenen mit einer akuten hepatischen Porphyrie (AHP), die • innerhalb der letzten 12 Monate klinisch bestätigt mindestens 4 (vier) …",
+    "group": null
+   },
+   {
+    "code": "21442.01",
+    "brand": "Idefirix",
+    "short": "Nach Kostengutsprache durch den Krankenversicherer und dabei unter Konsultation des Vertrauensarztes zur schnellen und vorübergehenden Inaktivierung von …",
+    "group": null
+   },
+   {
+    "code": "20791.01",
+    "brand": "Imfinzi",
+    "short": "Nicht-kleinzelliges Lungenkarzinom (NSCLC)",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20791.02",
+    "brand": "Imfinzi",
+    "short": "Kleinzelliges Lungenkarzinom (ES-SCLC) Als Erstlinienbehandlung in Kombination mit Etoposid und entweder Carboplatin oder Cisplatin von Patienten mit …",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "17079.03",
+    "brand": "MabThera",
+    "short": "Kombination MABTHERA mit POLIVY und Bendamustin bei rezidiviertem oder refraktärem diffusem grosszelligem B-Zell-Lymphom (DLBCL)",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20484.01",
+    "brand": "Mekinist",
+    "short": "Melanom inoperabel/metastasiert BRAF-V600, Kombination Dabrafenib + Trametinib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20484.02",
+    "brand": "Mekinist",
+    "short": "Melanom BRAF-V600 adjuvant nach Resektion, Kombination Dabrafenib + Trametinib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20484.03",
+    "brand": "Mekinist",
+    "short": "NSCLC metastasiert BRAF-V600, Kombination Dabrafenib + Trametinib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "22059.03",
+    "brand": "Pyzchiva",
+    "short": "Morbus Crohn",
+    "group": null
+   },
+   {
+    "code": "22060.03",
+    "brand": "Pyzchiva",
+    "short": "Morbus Crohn",
+    "group": null
+   },
+   {
+    "code": "21521.01",
+    "brand": "Qinlock",
+    "short": "GIST fortgeschritten nach Imatinib, Sunitinib und Regorafenib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21183.01",
+    "brand": "Rozlytrek",
+    "short": "Solide Tumoren",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21183.02",
+    "brand": "Rozlytrek",
+    "short": "Nicht-kleinzelliges Bronchialkarzinom (NSCLC)",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "22090.03",
+    "brand": "Steqeyma",
+    "short": "Morbus Crohn",
+    "group": null
+   },
+   {
+    "code": "22091.03",
+    "brand": "Steqeyma",
+    "short": "Morbus Crohn",
+    "group": null
+   },
+   {
+    "code": "20115.01",
+    "brand": "Tafinlar",
+    "short": "Melanom inoperabel/metastasiert BRAF-V600, Kombination Dabrafenib + Trametinib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20115.02",
+    "brand": "Tafinlar",
+    "short": "Melanom BRAF-V600 adjuvant nach Resektion, Kombination Dabrafenib + Trametinib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20115.03",
+    "brand": "Tafinlar",
+    "short": "NSCLC metastasiert BRAF-V600, Kombination Dabrafenib + Trametinib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21290.01",
+    "brand": "Trodelvy",
+    "short": "Triple-negatives Mammakarzinom (TNBC)",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21290.02",
+    "brand": "Trodelvy",
+    "short": "HR+/HER2- Mammakarzinom",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "22088.03",
+    "brand": "Ustekinumab Spirig HC",
+    "short": "Morbus Crohn",
+    "group": null
+   },
+   {
+    "code": "22122.03",
+    "brand": "Ustekinumab Spirig HC",
+    "short": "Morbus Crohn",
+    "group": null
+   },
+   {
+    "code": "22069.03",
+    "brand": "Wezenla",
+    "short": "Morbus Crohn",
+    "group": null
+   },
+   {
+    "code": "22124.03",
+    "brand": "Wezenla",
+    "short": "Morbus Crohn",
+    "group": null
+   },
+   {
+    "code": "22125.03",
+    "brand": "Wezenla",
+    "short": "Morbus Crohn",
+    "group": null
+   },
+   {
+    "code": "21783.01",
+    "brand": "Winrevair",
+    "short": "Wird zur",
+    "group": null
+   },
+   {
+    "code": "21480.01",
+    "brand": "Yuflyma",
+    "short": "Aktive rheumatoide Arthritis",
+    "group": null
+   },
+   {
+    "code": "21480.03",
+    "brand": "Yuflyma",
+    "short": "Aktiver Morbus Crohn",
+    "group": null
+   },
+   {
+    "code": "21480.XX",
+    "brand": "Yuflyma",
+    "short": "Die 20mg",
+    "group": null
+   }
+  ]
+ }
+]

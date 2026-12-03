@@ -10,9 +10,14 @@
   "status": "automatisch"
  },
  "17079.03|MabThera": {
-  "hash": "5d8afb8592",
-  "short": "DLBCL rezidiviert/refraktär, Kombination mit Polivy + Bendamustin",
-  "status": "KI, ungeprüft"
+  "hash": "60f358100d",
+  "short": "Kombination MABTHERA mit POLIVY und Bendamustin bei rezidiviertem oder refraktärem diffusem grosszelligem B-Zell-Lymphom (DLBCL)",
+  "status": "automatisch"
+ },
+ "17079.04|MabThera": {
+  "hash": "4b944d90f0",
+  "short": "Kombination",
+  "status": "automatisch"
  },
  "17354.01|Herceptin": {
   "hash": "8b9492e14f",
@@ -50,14 +55,14 @@
   "status": "KI, ungeprüft"
  },
  "18082.03|Avastin": {
-  "hash": "3c2471f500",
-  "short": "Nierenzellkarzinom 1L nach Nephrektomie, fortgeschritten/metastasiert, Kombination mit Interferon alfa-2a",
-  "status": "KI, ungeprüft"
+  "hash": "8744b6df9e",
+  "short": "Nierenzellkarzinom",
+  "status": "automatisch"
  },
  "18082.04|Avastin": {
-  "hash": "043ce8bc71",
-  "short": "Mammakarzinom HER2-negativ, 1L lokal rezidivierend/metastasiert, Kombination mit Paclitaxel",
-  "status": "KI, ungeprüft"
+  "hash": "3be2df97fa",
+  "short": "Mammakarzinom",
+  "status": "automatisch"
  },
  "18082.05|Avastin": {
   "hash": "d1d963fb38",
@@ -153,6 +158,11 @@
   "hash": "6db99abe8d",
   "short": "Multiples Myelom 1L, Kombination mit Bortezomib + Dexamethason (VRd)",
   "status": "KI, ungeprüft"
+ },
+ "18541.17|Revlimid": {
+  "hash": "6f5db1e15e",
+  "short": "In Kombination mit Tafasitamab und Rituximab",
+  "status": "automatisch"
  },
  "19016.01|Soliris": {
   "hash": "bf6896bc25",
@@ -865,14 +875,14 @@
   "status": "automatisch"
  },
  "20791.01|Imfinzi": {
-  "hash": "d330e18536",
+  "hash": "98bf64d308",
   "short": "Nicht-kleinzelliges Lungenkarzinom (NSCLC)",
   "status": "automatisch"
  },
  "20791.02|Imfinzi": {
-  "hash": "af584bd229",
-  "short": "Kleinzelliges Lungenkarzinom ES-SCLC, 1L, Kombination mit Etoposid + Carbo-/Cisplatin",
-  "status": "KI, ungeprüft"
+  "hash": "e61ae869aa",
+  "short": "Kleinzelliges Lungenkarzinom (ES-SCLC) Als Erstlinienbehandlung in Kombination mit Etoposid und entweder Carboplatin oder Cisplatin von Patienten mit …",
+  "status": "automatisch"
  },
  "20791.03|Imfinzi": {
   "hash": "6890078b01",
@@ -909,6 +919,11 @@
   "short": "DLBCL rezidiviert/refraktär, Kombination mit Polivy + Bendamustin",
   "status": "KI, ungeprüft"
  },
+ "20815.04|Truxima": {
+  "hash": "9771398006",
+  "short": "Kombination",
+  "status": "automatisch"
+ },
  "20818.01|Hemlibra": {
   "hash": "02f3130118",
   "short": "Patienten mit Hämophilie A mit Hemmkörpern",
@@ -943,6 +958,11 @@
   "hash": "21469d1494",
   "short": "DLBCL rezidiviert/refraktär, Kombination mit Polivy + Bendamustin",
   "status": "KI, ungeprüft"
+ },
+ "20820.04|Rixathon": {
+  "hash": "6ed0f3bc3d",
+  "short": "Kombination",
+  "status": "automatisch"
  },
  "20839.01|Verzenios": {
   "hash": "ca51ef0673",
@@ -1345,12 +1365,12 @@
   "status": "KI, ungeprüft"
  },
  "21183.01|Rozlytrek": {
-  "hash": "bdefcce33f",
+  "hash": "2be5f8edbb",
   "short": "Solide Tumoren",
   "status": "automatisch"
  },
  "21183.02|Rozlytrek": {
-  "hash": "b6daad3937",
+  "hash": "4c0a496b54",
   "short": "Nicht-kleinzelliges Bronchialkarzinom (NSCLC)",
   "status": "automatisch"
  },
@@ -1654,6 +1674,11 @@
   "short": "Multiples Myelom 1L, Kombination mit Bortezomib + Dexamethason (VRd)",
   "status": "KI, ungeprüft"
  },
+ "21312.17|Lenalidomid Sandoz": {
+  "hash": "57ea6e18d4",
+  "short": "In Kombination mit Tafasitamab und Rituximab",
+  "status": "automatisch"
+ },
  "21316.01|Abirateron Sandoz": {
   "hash": "301aa444b5",
   "short": "mCRPC asymptomatisch/leicht symptomatisch, Kombination mit LHRH-Agonist + Prednison/Prednisolon",
@@ -1665,17 +1690,17 @@
   "status": "KI, ungeprüft"
  },
  "21338.01|Enhertu": {
-  "hash": "2ac0cab8c9",
+  "hash": "c32c64e3cd",
   "short": "HER2-positiver Brustkrebs",
   "status": "automatisch"
  },
  "21338.02|Enhertu": {
-  "hash": "9934cb5f67",
+  "hash": "36aafdb93c",
   "short": "HER2-positiver Brustkrebs (3L+)",
   "status": "automatisch"
  },
  "21338.03|Enhertu": {
-  "hash": "a2759aa8ef",
+  "hash": "2c949170eb",
   "short": "HER2-niedrig-exprimierender Brustkrebs (HER2-low Breast Cancer)",
   "status": "automatisch"
  },
@@ -1774,6 +1799,11 @@
   "short": "Multiples Myelom 1L, Kombination mit Bortezomib + Dexamethason (VRd)",
   "status": "KI, ungeprüft"
  },
+ "21377.17|Lenalidomid BMS": {
+  "hash": "c91e45f48d",
+  "short": "In Kombination mit Tafasitamab und Rituximab",
+  "status": "automatisch"
+ },
  "21379.01|Lenalidomid-Teva": {
   "hash": "667e224d43",
   "short": "Multiples Myelom 1L (nicht transplantationsfähig), mit Dexamethason oder MP",
@@ -1833,6 +1863,11 @@
   "hash": "6db99abe8d",
   "short": "Multiples Myelom 1L, Kombination mit Bortezomib + Dexamethason (VRd)",
   "status": "KI, ungeprüft"
+ },
+ "21379.17|Lenalidomid-Teva": {
+  "hash": "89abdd52f5",
+  "short": "In Kombination mit Tafasitamab und Rituximab",
+  "status": "automatisch"
  },
  "21381.01|Lenalidomid Zentiva": {
   "hash": "667e224d43",
@@ -1894,6 +1929,11 @@
   "short": "Multiples Myelom 1L, Kombination mit Bortezomib + Dexamethason (VRd)",
   "status": "KI, ungeprüft"
  },
+ "21381.17|Lenalidomid Zentiva": {
+  "hash": "3e2f3efa44",
+  "short": "In Kombination mit Tafasitamab und Rituximab",
+  "status": "automatisch"
+ },
  "21384.01|Lenalidomid Spirig HC": {
   "hash": "667e224d43",
   "short": "Multiples Myelom 1L (nicht transplantationsfähig), mit Dexamethason oder MP",
@@ -1953,6 +1993,11 @@
   "hash": "6db99abe8d",
   "short": "Multiples Myelom 1L, Kombination mit Bortezomib + Dexamethason (VRd)",
   "status": "KI, ungeprüft"
+ },
+ "21384.17|Lenalidomid Spirig HC": {
+  "hash": "e504410731",
+  "short": "In Kombination mit Tafasitamab und Rituximab",
+  "status": "automatisch"
  },
  "21390.01|Rybrevant": {
   "hash": "1bd89499f1",
@@ -2034,9 +2079,19 @@
   "short": "Multiples Myelom 1L, Kombination mit Bortezomib + Dexamethason (VRd)",
   "status": "KI, ungeprüft"
  },
+ "21398.17|Lenalidomid Accord": {
+  "hash": "5caa5c6a74",
+  "short": "In Kombination mit Tafasitamab und Rituximab",
+  "status": "automatisch"
+ },
  "21401.01|Minjuvi": {
   "hash": "7ebc7bb8ff",
   "short": "2L+ diffuses grosszelliges B-Zell-Lymphom (DLBCL) in Kombination mit Lenalidomid",
+  "status": "automatisch"
+ },
+ "21401.02|Minjuvi": {
+  "hash": "7d65a4527e",
+  "short": "2L+ Follikuläres Lymphom (FL) in Kombination mit Lenalidomid und Rituximab intravenös",
   "status": "automatisch"
  },
  "21402.01|Koselugo": {
@@ -2108,6 +2163,11 @@
   "hash": "6db99abe8d",
   "short": "Multiples Myelom 1L, Kombination mit Bortezomib + Dexamethason (VRd)",
   "status": "KI, ungeprüft"
+ },
+ "21420.17|Lenalidomid Devatis": {
+  "hash": "ed52cb36fa",
+  "short": "In Kombination mit Tafasitamab und Rituximab",
+  "status": "automatisch"
  },
  "21423.01|Abirateron Accord": {
   "hash": "854c961546",
@@ -2294,6 +2354,11 @@
   "short": "Multiples Myelom 1L, Kombination mit Bortezomib + Dexamethason (VRd)",
   "status": "KI, ungeprüft"
  },
+ "21626.17|Lenalidomid Viatris": {
+  "hash": "3040386eb6",
+  "short": "In Kombination mit Tafasitamab und Rituximab",
+  "status": "automatisch"
+ },
  "21628.01|Cabazitaxel Sandoz": {
   "hash": "3ba1e6f238",
   "short": "mCRPC nach Docetaxel, Kombination mit Prednison/Prednisolon",
@@ -2339,6 +2404,11 @@
   "short": "Mantelzelllymphom rezidiviert/refraktär, Monotherapie",
   "status": "KI, ungeprüft"
  },
+ "21651.05|Calquence": {
+  "hash": "8a570ec823",
+  "short": "1L chronisch lymphatische Leukämie, uIGHV (CLL, Kombinationstherapie)",
+  "status": "automatisch"
+ },
  "21672.01|Cabazitaxel Viatris": {
   "hash": "eae0802b6e",
   "short": "mCRPC nach Docetaxel, Kombination mit Prednison/Prednisolon",
@@ -2355,14 +2425,19 @@
   "status": "KI, ungeprüft"
  },
  "21692.01|Alhemo": {
-  "hash": "1bbbcf4811",
-  "short": "Hämophilie A mit Hemmkörpern, Prophylaxe (ab 12 J.)",
-  "status": "KI, ungeprüft"
+  "hash": "793c85d84a",
+  "short": "Patienten mit Hämophilie A mit Hemmkörpern",
+  "status": "automatisch"
  },
  "21692.02|Alhemo": {
-  "hash": "1da6cee91e",
-  "short": "Hämophilie B mit Hemmkörpern, Prophylaxe (ab 12 J.)",
-  "status": "KI, ungeprüft"
+  "hash": "61a0cc6d74",
+  "short": "Patienten mit Hämophilie B mit Hemmkörpern",
+  "status": "automatisch"
+ },
+ "21692.03|Alhemo": {
+  "hash": "6b549b5751",
+  "short": "Patienten mit schwerer Hämophilie B ohne Hemmkörper",
+  "status": "automatisch"
  },
  "21693.01|Jaypirca": {
   "hash": "c7b042ede9",
@@ -2472,6 +2547,11 @@
  "21773.04|Pomalidomid Sandoz": {
   "hash": "6983c9fd72",
   "short": "In Kombination mit Isatuximab und Dexamethason",
+  "status": "automatisch"
+ },
+ "21781.01|Ebvallo Injektionsdispersion": {
+  "hash": "44510c1669",
+  "short": "EBVALLO wird vergütet als Monotherapie für die",
   "status": "automatisch"
  },
  "21784.01|Fabhalta": {
@@ -2594,6 +2674,11 @@
   "short": "DLBCL rezidiviert/refraktär, Kombination mit Polivy + Bendamustin",
   "status": "KI, ungeprüft"
  },
+ "21862.04|Ruxience": {
+  "hash": "7c5beea315",
+  "short": "Kombination",
+  "status": "automatisch"
+ },
  "21880.01|Pomalidomid-Teva": {
   "hash": "f4c39f66af",
   "short": "Multiples Myelom 3L+, Kombination mit Elotuzumab + Dexamethason",
@@ -2662,6 +2747,11 @@
  "22012.04|Eltrombopag-Mepha": {
   "hash": "10515672b1",
   "short": "Immunthrombozytopenische Purpura (ITP) – Kinder ab 6 Jahren",
+  "status": "automatisch"
+ },
+ "22029.01|Hetronifly": {
+  "hash": "8eb97c23d1",
+  "short": "SCLC HETRONIFLY ist vergütet in Kombination mit Carboplatin und Etoposid für die Erstlinientherapie von Patienten mit fortgeschrittenem kleinzelligem …",
   "status": "automatisch"
  },
  "22030.03|Eltrombopag Zentiva": {
@@ -3213,5 +3303,20 @@
   "hash": "da1863f8fa",
   "short": "SSc-ILD (interstitielle Lungenerkrankung bei systemischer Sklerose)",
   "status": "KI, ungeprüft"
+ },
+ "22210.01|Junod": {
+  "hash": "076d069358",
+  "short": "Behandlung der Osteoporose bei postmenopausalen Frauen (Reduktion um mehr als 2,5 Standard-Abweichungen bei der Osteodensitometrie oder bei Fraktur). …",
+  "status": "automatisch"
+ },
+ "22212.01|Paclitaxel-Albumin Zentiva Parenteral": {
+  "hash": "1992b28cf3",
+  "short": "Adenokarzinom des Pankreas",
+  "status": "automatisch"
+ },
+ "22212.02|Paclitaxel-Albumin Zentiva Parenteral": {
+  "hash": "ec993463cc",
+  "short": "Behandlung des metastasierenden Mammakarzinoms Nach vorgängiger Kostengutsprache durch den Krankenversicherer nach vorgängiger Konsultation des …",
+  "status": "automatisch"
  }
 }

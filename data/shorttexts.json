@@ -6,23 +6,23 @@
  },
  "17079.02|MabThera": {
   "hash": "aa0926462d",
-  "short": "Autoimmunerkrankungen",
-  "status": "automatisch"
+  "short": "Autoimmunerkrankungen (rheumatoide Arthritis, ANCA-Vaskulitis u. a.)",
+  "status": "KI, ungeprüft"
  },
  "17079.03|MabThera": {
   "hash": "60f358100d",
-  "short": "Kombination MABTHERA mit POLIVY und Bendamustin bei rezidiviertem oder refraktärem diffusem grosszelligem B-Zell-Lymphom (DLBCL)",
-  "status": "automatisch"
+  "short": "DLBCL R/R ohne SZT-Option, Kombination mit Polatuzumab vedotin und Bendamustin",
+  "status": "KI, ungeprüft"
  },
  "17079.04|MabThera": {
   "hash": "4b944d90f0",
-  "short": "Kombination",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Lenalidomid",
+  "status": "KI, ungeprüft"
  },
  "17354.01|Herceptin": {
   "hash": "8b9492e14f",
-  "short": "In Kombination mit Pertuzumab (PERJETA) als adjuvante Therapie des Mammakarzinoms",
-  "status": "automatisch"
+  "short": "Mammakarzinom HER2-positiv, adjuvant, Kombination mit Pertuzumab",
+  "status": "KI, ungeprüft"
  },
  "17354.02|Herceptin": {
   "hash": "5cf322a2aa",
@@ -56,13 +56,13 @@
  },
  "18082.03|Avastin": {
   "hash": "8744b6df9e",
-  "short": "Nierenzellkarzinom",
-  "status": "automatisch"
+  "short": "1L Nierenzellkarzinom nach Nephrektomie, Kombination mit Interferon alfa-2a",
+  "status": "KI, ungeprüft"
  },
  "18082.04|Avastin": {
   "hash": "3be2df97fa",
-  "short": "Mammakarzinom",
-  "status": "automatisch"
+  "short": "1L Mammakarzinom HER2-negativ, lokal rezidivierend/metastasiert, Kombination mit Paclitaxel",
+  "status": "KI, ungeprüft"
  },
  "18082.05|Avastin": {
   "hash": "d1d963fb38",
@@ -121,13 +121,13 @@
  },
  "18541.08|Revlimid": {
   "hash": "4d2c430585",
-  "short": "In Kombination mit Elotuzumab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom nach ≥2 Vortherapien, Kombination mit Elotuzumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "18541.09|Revlimid": {
   "hash": "94dd37e262",
-  "short": "In Kombination mit Ixazomib und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Ixazomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "18541.11|Revlimid": {
   "hash": "34f7b0fe57",
@@ -136,23 +136,23 @@
  },
  "18541.12|Revlimid": {
   "hash": "bd00f9ee43",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "18541.13|Revlimid": {
   "hash": "7bbce9bb3c",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "18541.14|Revlimid": {
   "hash": "dcef12dbef",
-  "short": "In Kombination mit Isatuximab, Bortezomib und Dexamethason (IsaVRd)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Isatuximab, Bortezomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "18541.15|Revlimid": {
   "hash": "69beab7375",
-  "short": "In Kombination mit DARZALEX SC, Bortezomib und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, Kombination mit Daratumumab s.c., Bortezomib und Dexamethason (D-VRd)",
+  "status": "KI, ungeprüft"
  },
  "18541.16|Revlimid": {
   "hash": "6db99abe8d",
@@ -161,8 +161,8 @@
  },
  "18541.17|Revlimid": {
   "hash": "6f5db1e15e",
-  "short": "In Kombination mit Tafasitamab und Rituximab",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
+  "status": "KI, ungeprüft"
  },
  "19016.01|Soliris": {
   "hash": "bf6896bc25",
@@ -176,23 +176,23 @@
  },
  "19225.01|Revolade": {
   "hash": "9067f88be5",
-  "short": "Schwere aplastische Anämie (SAA) – 1L",
-  "status": "automatisch"
+  "short": "1L schwere aplastische Anämie (ab 6 Jahren), Kombination mit Immunsuppression",
+  "status": "KI, ungeprüft"
  },
  "19225.02|Revolade": {
   "hash": "041372bec0",
-  "short": "Schwere aplastische Anämie (SAA) – 2L+",
-  "status": "automatisch"
+  "short": "Schwere aplastische Anämie refraktär/vorbehandelt, ohne SZT-Option",
+  "status": "KI, ungeprüft"
  },
  "19225.03|Revolade": {
   "hash": "2300b3db08",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Erwachsene",
-  "status": "automatisch"
+  "short": "ITP bei Erwachsenen, nach ungenügendem Ansprechen auf andere Therapien",
+  "status": "KI, ungeprüft"
  },
  "19225.04|Revolade": {
   "hash": "cbe828aab8",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Kinder ab 6 Jahren",
-  "status": "automatisch"
+  "short": "Chronische ITP (≥6 Monate) bei Kindern ab 6 Jahren, nach ungenügendem Ansprechen auf Vortherapie",
+  "status": "KI, ungeprüft"
  },
  "19436.01|Jevtana": {
   "hash": "d0e62f3a8f",
@@ -201,38 +201,38 @@
  },
  "19520.01|Yervoy": {
   "hash": "01b305b8d1",
-  "short": "Melanom Monotherapie",
-  "status": "automatisch"
+  "short": "Melanom fortgeschritten, vorbehandelt, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "19520.02|Yervoy": {
   "hash": "8e9d70cca6",
-  "short": "Melanom Kombinationstherapie",
-  "status": "automatisch"
+  "short": "Melanom fortgeschritten, Kombination mit Nivolumab",
+  "status": "KI, ungeprüft"
  },
  "19520.03|Yervoy": {
   "hash": "44d88ea519",
-  "short": "Nierenzellkarzinom (RCC)",
-  "status": "automatisch"
+  "short": "1L Nierenzellkarzinom fortgeschritten, intermediäres/ungünstiges Risiko, Kombination mit Nivolumab",
+  "status": "KI, ungeprüft"
  },
  "19520.04|Yervoy": {
   "hash": "8b0c7bcfcc",
-  "short": "Kolorektales Karzinom (CRC) mit dMMR/MSI-H",
-  "status": "automatisch"
+  "short": "Kolorektalkarzinom MSI-H/dMMR nach Fluoropyrimidin-Chemotherapie, Kombination mit Nivolumab",
+  "status": "KI, ungeprüft"
  },
  "19520.05|Yervoy": {
   "hash": "7b7e115dab",
-  "short": "Ösophageales Plattenepithelkarzinom (OSCC)",
-  "status": "automatisch"
+  "short": "1L Ösophagus-Plattenepithelkarzinom, PD-L1 ≥1%, Kombination mit Nivolumab",
+  "status": "KI, ungeprüft"
  },
  "19520.06|Yervoy": {
   "hash": "680a00d9e3",
-  "short": "Malignes pleurales Mesotheliom (MPM)",
-  "status": "automatisch"
+  "short": "1L Pleuramesotheliom, nicht resezierbar, Kombination mit Nivolumab",
+  "status": "KI, ungeprüft"
  },
  "19520.07|Yervoy": {
   "hash": "b39f845d28",
-  "short": "Nicht-kleinzelliges Lungenkarzinom (NSCLC)",
-  "status": "automatisch"
+  "short": "1L NSCLC metastasiert, ohne EGFR/ALK, Kombination mit Nivolumab und 2 Zyklen Platin-Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "19608.01|Zytiga": {
   "hash": "48b0fc86e4",
@@ -246,13 +246,13 @@
  },
  "19972.01|Perjeta": {
   "hash": "f08ab069e1",
-  "short": "Metastasiertes Mammakarzinom",
-  "status": "automatisch"
+  "short": "1L Mammakarzinom HER2-positiv, metastasiert, Kombination mit Trastuzumab und Docetaxel",
+  "status": "KI, ungeprüft"
  },
  "19972.02|Perjeta": {
   "hash": "58d40c7364",
-  "short": "Neoadjuvante Therapie des Mammakarzinoms",
-  "status": "automatisch"
+  "short": "Mammakarzinom HER2-positiv, neoadjuvant, Kombination mit Trastuzumab und Docetaxel (± Carboplatin)",
+  "status": "KI, ungeprüft"
  },
  "19972.03|Perjeta": {
   "hash": "06b7837aa6",
@@ -291,13 +291,13 @@
  },
  "20050.01|Stivarga": {
   "hash": "8c4320754f",
-  "short": "Indikationsübergreifende Limitatio (CRC, GIST und HCC)",
-  "status": "automatisch"
+  "short": "Kolorektalkarzinom, GIST oder HCC (gemeinsame Limitation, Indikation siehe BAG-Text)",
+  "status": "KI, ungeprüft"
  },
  "20084.01|Kadcyla": {
   "hash": "6e0957687a",
-  "short": "Metastasierter Brustkrebs",
-  "status": "automatisch"
+  "short": "Mammakarzinom HER2-positiv, fortgeschritten/metastasiert, nach Trastuzumab und Taxan, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20084.02|Kadcyla": {
   "hash": "948052ba83",
@@ -321,38 +321,38 @@
  },
  "20221.01|Imnovid": {
   "hash": "e0b8b043a2",
-  "short": "In Kombination mit Elotuzumab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom nach ≥2 Vortherapien, Kombination mit Elotuzumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "20221.03|Imnovid": {
   "hash": "6b09df3b9c",
-  "short": "In Kombination mit Daratumumab und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "20221.04|Imnovid": {
   "hash": "5319092874",
-  "short": "In Kombination mit Isatuximab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom R/R nach ≥2 Vortherapien, Kombination mit Isatuximab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "20248.01|Gazyvaro": {
   "hash": "a35d201ce2",
-  "short": "Chronische lymphatische Leukämie (CLL)",
-  "status": "automatisch"
+  "short": "1L CLL bei unfitten Patienten, Kombination mit Chlorambucil",
+  "status": "KI, ungeprüft"
  },
  "20248.02|Gazyvaro": {
   "hash": "d0704566c9",
-  "short": "Refraktäres oder rezidiviertes follikuläres Lymphom (FL r/r)",
-  "status": "automatisch"
+  "short": "Follikuläres Lymphom, Rituximab-refraktär, Kombination mit Bendamustin, danach Erhaltung",
+  "status": "KI, ungeprüft"
  },
  "20248.03|Gazyvaro": {
   "hash": "c5df8391e8",
-  "short": "Bisher unbehandeltes follikuläres Lymphom (FL 1L)",
-  "status": "automatisch"
+  "short": "1L follikuläres Lymphom (FLIPI ≥2), Kombination mit Chemotherapie, danach Erhaltung",
+  "status": "KI, ungeprüft"
  },
  "20248.04|Gazyvaro": {
   "hash": "d06f430620",
-  "short": "Lupusnephritis (LN)",
-  "status": "automatisch"
+  "short": "Lupusnephritis Klasse III/IV (± V), aktiv, Kombination mit Mycophenolatmofetil",
+  "status": "KI, ungeprüft"
  },
  "20252.01|Xofigo": {
   "hash": "5b518b83df",
@@ -391,143 +391,143 @@
  },
  "20408.02|Lenvima": {
   "hash": "a8ca0da2c7",
-  "short": "Hepatozelluläres Karzinom (HCC)",
-  "status": "automatisch"
+  "short": "1L hepatozelluläres Karzinom, fortgeschritten, nicht resezierbar, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20408.03|Lenvima": {
   "hash": "49c77c7c02",
-  "short": "2L Endometriumkarzinom (in Kombination mit Pembrolizumab)",
-  "status": "automatisch"
+  "short": "Endometriumkarzinom nicht MSI-H/dMMR nach Platin-Therapie, Kombination mit Pembrolizumab",
+  "status": "KI, ungeprüft"
  },
  "20416.01|Keytruda": {
   "hash": "3b81989b08",
-  "short": "1L NSCLC (Monotherapie) KN024",
-  "status": "automatisch"
+  "short": "1L NSCLC metastasiert, PD-L1 TPS ≥50%, ohne EGFR/ALK, Monotherapie (KN024)",
+  "status": "KI, ungeprüft"
  },
  "20416.02|Keytruda": {
   "hash": "e73e9ced14",
-  "short": "1L nicht-plattenepitheliales NSCLC (in Kombination mit Pemetrexed und Platin-Chemotherapie) KN189",
-  "status": "automatisch"
+  "short": "1L NSCLC nicht-plattenepithelial, ohne EGFR/ALK, Kombination mit Pemetrexed/Platin (KN189)",
+  "status": "KI, ungeprüft"
  },
  "20416.03|Keytruda": {
   "hash": "97ef5b8cea",
-  "short": "1L plattenepitheliales NSCLC (in Kombination mit Carboplatin und Paclitaxel) KN407",
-  "status": "automatisch"
+  "short": "1L NSCLC plattenepithelial, Kombination mit Carboplatin und Paclitaxel (KN407)",
+  "status": "KI, ungeprüft"
  },
  "20416.04|Keytruda": {
   "hash": "e396d0517d",
-  "short": "2L NSCLC (Monotherapie) KN010",
-  "status": "automatisch"
+  "short": "NSCLC nach Chemotherapie, PD-L1-positiv, Monotherapie (KN010)",
+  "status": "KI, ungeprüft"
  },
  "20416.05|Keytruda": {
   "hash": "5fb44da591",
-  "short": "Melanom (Monotherapie) KN006",
-  "status": "automatisch"
+  "short": "Melanom nicht resezierbar/metastasiert, Monotherapie (KN006)",
+  "status": "KI, ungeprüft"
  },
  "20416.06|Keytruda": {
   "hash": "6a75a52864",
-  "short": "Melanom adjuvant (Monotherapie) KN054",
-  "status": "automatisch"
+  "short": "Melanom adjuvant nach Resektion (Lymphknotenbefall), Monotherapie (KN054)",
+  "status": "KI, ungeprüft"
  },
  "20416.07|Keytruda": {
   "hash": "4b02c526c9",
-  "short": "Urothelkarzinom (Monotherapie) KN045",
-  "status": "automatisch"
+  "short": "Urothelkarzinom nach Platin-Chemotherapie, Monotherapie (KN045)",
+  "status": "KI, ungeprüft"
  },
  "20416.08|Keytruda": {
   "hash": "10f285b18a",
-  "short": "1L Plattenepithelkarzinom im Kopf- und Halsbereich (HNSCC) (in Kombination mit Platin- und 5-Fluorouracil (5-FU)-haltiger Chemotherapie) KN048",
-  "status": "automatisch"
+  "short": "1L HNSCC rezidivierend/metastasiert, PD-L1-positiv, Kombination mit Platin und 5-FU (KN048)",
+  "status": "KI, ungeprüft"
  },
  "20416.09|Keytruda": {
   "hash": "3c7fb9d01f",
-  "short": "Vorbehandelte Patienten mit einem Plattenepithelkarzinom im Kopf- und Halsbereich nach platinbasierter Chemotherapie (HNSCC) (Monotherapie) KN040",
-  "status": "automatisch"
+  "short": "HNSCC rezidivierend/metastasiert nach Platin-Chemotherapie, Monotherapie (KN040)",
+  "status": "KI, ungeprüft"
  },
  "20416.10|Keytruda": {
   "hash": "6d0faa5740",
-  "short": "Klassisches Hodgkin-Lymphom (Monotherapie) bei erwachsenen Patienten KN204",
-  "status": "automatisch"
+  "short": "Klassisches Hodgkin-Lymphom R/R, Erwachsene, ohne SZT-Option, Monotherapie (KN204)",
+  "status": "KI, ungeprüft"
  },
  "20416.11|Keytruda": {
   "hash": "71fd899eb3",
-  "short": "Klassisches Hodgkin-Lymphom (Monotherapie) bei pädiatrischen Patienten KN051",
-  "status": "automatisch"
+  "short": "Klassisches Hodgkin-Lymphom R/R, Kinder, Monotherapie (KN051)",
+  "status": "KI, ungeprüft"
  },
  "20416.12|Keytruda": {
   "hash": "b93e4856ee",
-  "short": "3L Primäres mediastinales grosszelliges B-Zell-Lymphom (rrPMBCL) (Monotherapie) KN170",
-  "status": "automatisch"
+  "short": "PMBCL R/R nach ≥2 Vortherapien, Monotherapie (KN170)",
+  "status": "KI, ungeprüft"
  },
  "20416.13|Keytruda": {
   "hash": "17b83d3572",
-  "short": "1L metastasiertes kolorektales Karzinom (CRC) mit hoher Mikrosatelliteninstabilität (MSI-H) (Monotherapie) KN177",
-  "status": "automatisch"
+  "short": "1L Kolorektalkarzinom metastasiert, MSI-H/dMMR, Monotherapie (KN177)",
+  "status": "KI, ungeprüft"
  },
  "20416.14|Keytruda": {
   "hash": "0c387fd762",
-  "short": "2L nicht resezierbares metastasiertes kolorektales Karzinom (CRC) mit hoher Mikrosatelliteninstabilität (MSI-H) (Monotherapie) KN164",
-  "status": "automatisch"
+  "short": "Kolorektalkarzinom MSI-H/dMMR nach Fluoropyrimidin-Kombinationstherapie, Monotherapie (KN164)",
+  "status": "KI, ungeprüft"
  },
  "20416.15|Keytruda": {
   "hash": "1d9bb229d7",
-  "short": "2L Endometriumkarzinom, Magenkarzinom, Dünndarmkarzinom oder Gallengangskarzinom mit hoher Mikrosatelliteninstabilität (MSI-H) (Monotherapie) KN158",
-  "status": "automatisch"
+  "short": "Endometrium-, Magen-, Dünndarm- oder Gallengangskarzinom MSI-H/dMMR, 2L+, Monotherapie (KN158)",
+  "status": "KI, ungeprüft"
  },
  "20416.16|Keytruda": {
   "hash": "7ebb8141ce",
-  "short": "1L Persistierendes, rezidivierendes oder metastasiertes Zervixkarzinom (in Kombination mit Platin-Chemotherapie und Paclitaxel, mit oder ohne Bevacizumab) KN826",
-  "status": "automatisch"
+  "short": "1L Zervixkarzinom persistierend/rezidivierend/metastasiert, Kombination mit Platin/Paclitaxel ± Bevacizumab (KN826)",
+  "status": "KI, ungeprüft"
  },
  "20416.17|Keytruda": {
   "hash": "1be3096359",
-  "short": "Lokal rezidiverendes, nicht resezierbares oder metastasiertes triple-negatives Mammakarzinom (in Kombination mit Chemotherapie) KN355",
-  "status": "automatisch"
+  "short": "1L TNBC rezidivierend/metastasiert, PD-L1 CPS ≥10, Kombination mit Chemotherapie (KN355)",
+  "status": "KI, ungeprüft"
  },
  "20416.18|Keytruda": {
   "hash": "ec661205f6",
-  "short": "1L fortgeschrittenes Nierenzellkarzinom (RCC) (in Kombination mit Lenvatinib) KN581",
-  "status": "automatisch"
+  "short": "1L Nierenzellkarzinom fortgeschritten, intermediäres/ungünstiges Risiko, Kombination mit Lenvatinib (KN581)",
+  "status": "KI, ungeprüft"
  },
  "20416.19|Keytruda": {
   "hash": "ed5f4b2c96",
-  "short": "2L Endometriumkarzinom (in Kombination mit Lenvatinib) (KN775)",
-  "status": "automatisch"
+  "short": "Endometriumkarzinom nicht MSI-H/dMMR nach Platin-Therapie, Kombination mit Lenvatinib (KN775)",
+  "status": "KI, ungeprüft"
  },
  "20416.20|Keytruda": {
   "hash": "d6a0bb9728",
-  "short": "1L HER2+ Magenkarzinom oder Karzinom des gastroösophagealen Übergangs (GEJC) (in Kombination mit Trastuzumbab, Fluoropyrimidin und platinbasierter Chemotherapie) KN811",
-  "status": "automatisch"
+  "short": "1L Magen-/GEJ-Karzinom HER2-positiv, Kombination mit Trastuzumab und Fluoropyrimidin/Platin (KN811)",
+  "status": "KI, ungeprüft"
  },
  "20416.21|Keytruda": {
   "hash": "c782e1d6cd",
-  "short": "1L HER2- negatives Magenkarzinom oder Karzinom des gastroösophagealen Übergangs (GEJC) (in Kombination mit Fluoropyrimidin und platinbasierter Chemotherapie KN859",
-  "status": "automatisch"
+  "short": "1L Magen-/GEJ-Karzinom HER2-negativ, Kombination mit Fluoropyrimidin/Platin (KN859)",
+  "status": "KI, ungeprüft"
  },
  "20416.22|Keytruda": {
   "hash": "8fe02eb7a9",
-  "short": "Biliäres Karzinom KN966",
-  "status": "automatisch"
+  "short": "1L biliäres Karzinom, Kombination mit Gemcitabin und Cisplatin (KN966)",
+  "status": "KI, ungeprüft"
  },
  "20416.23|Keytruda": {
   "hash": "f21f8f8e87",
-  "short": "Triple-negatives Mammakarzinom (TNBC) neoadjuvant/adjuvant KN522",
-  "status": "automatisch"
+  "short": "TNBC früh (Hochrisiko), neoadjuvant mit Chemotherapie, danach adjuvant Monotherapie (KN522)",
+  "status": "KI, ungeprüft"
  },
  "20416.24|Keytruda": {
   "hash": "0e85377cd1",
-  "short": "Zervixkarzinom im FIGO 2014 Stadium III-IVA KNA18",
-  "status": "automatisch"
+  "short": "Zervixkarzinom FIGO III–IVA, Kombination mit Cisplatin-basierter Radiochemotherapie (KNA18)",
+  "status": "KI, ungeprüft"
  },
  "20416.25|Keytruda": {
   "hash": "81a1eadb61",
-  "short": "Nierenzellkarzinom (RCC) adjuvant KN564",
-  "status": "automatisch"
+  "short": "Nierenzellkarzinom klarzellig, adjuvant nach Nephrektomie (hohes Rezidivrisiko), Monotherapie (KN564)",
+  "status": "KI, ungeprüft"
  },
  "20416.26|Keytruda": {
   "hash": "d89c5db6e5",
-  "short": "NSCLC im Frühstadium, adjuvant KN091",
-  "status": "automatisch"
+  "short": "NSCLC Stadium IB–IIIA, adjuvant nach Resektion und Chemotherapie, Monotherapie (KN091)",
+  "status": "KI, ungeprüft"
  },
  "20417.01|Cotellic": {
   "hash": "08de04a98b",
@@ -626,33 +626,33 @@
  },
  "20481.02|Kyprolis": {
   "hash": "b9d8f30373",
-  "short": "In Kombination mit Daratumumab und Dexamethason (KDd)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason (KDd)",
+  "status": "KI, ungeprüft"
  },
  "20481.03|Kyprolis": {
   "hash": "f2716220dc",
-  "short": "In Kombination mit Daratumumab und Dexamethason (KDd)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason (KDd)",
+  "status": "KI, ungeprüft"
  },
  "20481.04|Kyprolis": {
   "hash": "863cfe62fe",
-  "short": "In Kombination mit Dexamethason (Kd)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Dexamethason (Kd)",
+  "status": "KI, ungeprüft"
  },
  "20481.05|Kyprolis": {
   "hash": "e4e381240f",
-  "short": "In Kombination mit Dexamethason (Kd)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Dexamethason (Kd)",
+  "status": "KI, ungeprüft"
  },
  "20481.06|Kyprolis": {
   "hash": "7ae133b2b7",
-  "short": "In Kombination mit Lenalidomid und Dexamethason (KRd)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Lenalidomid und Dexamethason (KRd)",
+  "status": "KI, ungeprüft"
  },
  "20481.07|Kyprolis": {
   "hash": "412ef416d2",
-  "short": "In Kombination mit Isatuximab und Dexamethason (IsaKd)",
-  "status": "automatisch"
+  "short": "Multiples Myelom nach 1–3 Vortherapien, Kombination mit Isatuximab und Dexamethason (IsaKd)",
+  "status": "KI, ungeprüft"
  },
  "20484.01|Mekinist": {
   "hash": "c6f0b0879c",
@@ -681,18 +681,18 @@
  },
  "20518.03|Tagrisso": {
   "hash": "e7d6852f96",
-  "short": "1L NSCLC (Kombinationstherapie)",
-  "status": "automatisch"
+  "short": "1L NSCLC EGFR-mutiert, nicht-plattenepithelial, Kombination mit Pemetrexed und Platin",
+  "status": "KI, ungeprüft"
  },
  "20544.01|Empliciti": {
   "hash": "157d8a48a5",
-  "short": "In Kombination mit Lenalidomid und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Lenalidomid und Dexamethason (ERd)",
+  "status": "KI, ungeprüft"
  },
  "20544.02|Empliciti": {
   "hash": "b7a53e6ed4",
-  "short": "In Kombination mit Pomalidomid und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom nach ≥2 Vortherapien (inkl. Lenalidomid und PI), Kombination mit Pomalidomid und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "20588.01|Ibrance": {
   "hash": "312e3b5083",
@@ -761,33 +761,33 @@
  },
  "20641.04|Tecentriq": {
   "hash": "7166063cda",
-  "short": "NSCLC im Frühstadium, adjuvant",
-  "status": "automatisch"
+  "short": "NSCLC Stadium II–IIIA, PD-L1 ≥50%, adjuvant nach Resektion und Chemotherapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20641.05|Tecentriq": {
   "hash": "342252109f",
-  "short": "1L nicht-plattenepitheliales NSCLC (in Kombination mit Nab-Paclitaxel und Carboplatin)",
-  "status": "automatisch"
+  "short": "1L NSCLC nicht-plattenepithelial, ohne EGFR/ALK, Kombination mit Nab-Paclitaxel und Carboplatin",
+  "status": "KI, ungeprüft"
  },
  "20641.06|Tecentriq": {
   "hash": "5eebecc0da",
-  "short": "1L nicht-plattenepitheliales NSCLC (in Kombination mit Paclitaxel und Carboplatin)",
-  "status": "automatisch"
+  "short": "1L NSCLC nicht-plattenepithelial, ohne EGFR/ALK, Kombination mit Paclitaxel und Carboplatin (± Bevacizumab)",
+  "status": "KI, ungeprüft"
  },
  "20642.01|Lonsurf": {
   "hash": "9f87f4d9c4",
-  "short": "Kolorektales Karzinom (KRK) – Monotherapie",
-  "status": "automatisch"
+  "short": "Kolorektalkarzinom metastasiert nach Standardtherapien, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20642.02|Lonsurf": {
   "hash": "5e2e3158c6",
-  "short": "Magenkarzinom",
-  "status": "automatisch"
+  "short": "Magen-/GEJ-Karzinom metastasiert nach ≥2 Chemotherapien, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20642.03|Lonsurf": {
   "hash": "1ed1625039",
-  "short": "Kolorektales Karzinom (KRK) – Kombination mit Bevacizumab",
-  "status": "automatisch"
+  "short": "Kolorektalkarzinom metastasiert nach ≤2 Vortherapien, Kombination mit Bevacizumab",
+  "status": "KI, ungeprüft"
  },
  "20662.01|Blincyto": {
   "hash": "c67a47171d",
@@ -811,33 +811,33 @@
  },
  "20679.01|Kisplyx": {
   "hash": "bfd7449e04",
-  "short": "1L fortgeschrittenes (nicht resezierbares oder metastasiertes) Nierenzellkarzinom mit intermediärem/ungünstigem Risikoprofil von erwachsenen Patienten",
-  "status": "automatisch"
+  "short": "1L Nierenzellkarzinom fortgeschritten, intermediäres/ungünstiges Risiko, Kombination mit Pembrolizumab",
+  "status": "KI, ungeprüft"
  },
  "20682.01|Kisqali": {
   "hash": "148a881c52",
-  "short": "Fortgeschrittener oder metastasierter Brustkrebs in Kombination mit AI 1L",
-  "status": "automatisch"
+  "short": "1L Mammakarzinom HR+/HER2−, fortgeschritten/metastasiert, Kombination mit Aromatasehemmer",
+  "status": "KI, ungeprüft"
  },
  "20682.02|Kisqali": {
   "hash": "143cf988b5",
-  "short": "Fortgeschrittener oder metastasierter Brustkrebs in Kombination mit Fulvestrant 1L endokrin sensitiv",
-  "status": "automatisch"
+  "short": "1L Mammakarzinom HR+/HER2−, fortgeschritten, endokrin sensitiv, Kombination mit Fulvestrant",
+  "status": "KI, ungeprüft"
  },
  "20682.03|Kisqali": {
   "hash": "1f58013129",
-  "short": "Fortgeschrittener oder metastasierter Brustkrebs in Kombination mit Fulvestrant 1L endokrin resistent",
-  "status": "automatisch"
+  "short": "Mammakarzinom HR+/HER2−, fortgeschritten, endokrin resistent, Kombination mit Fulvestrant",
+  "status": "KI, ungeprüft"
  },
  "20682.04|Kisqali": {
   "hash": "7c10840821",
-  "short": "Fortgeschrittener oder metastasierter Brustkrebs in Kombination mit Fulvestrant 2L",
-  "status": "automatisch"
+  "short": "Mammakarzinom HR+/HER2−, fortgeschritten, 2L nach endokriner Therapie, Kombination mit Fulvestrant",
+  "status": "KI, ungeprüft"
  },
  "20682.05|Kisqali": {
   "hash": "e1143aa912",
-  "short": "Früher Brustkrebs (adjuvant)",
-  "status": "automatisch"
+  "short": "Frühes Mammakarzinom HR+/HER2−, Hochrisiko, adjuvant, Kombination mit Aromatasehemmer",
+  "status": "KI, ungeprüft"
  },
  "20696.01|Besponsa": {
   "hash": "cb2d741144",
@@ -856,53 +856,53 @@
  },
  "20764.01|Venclyxto": {
   "hash": "30668c1e82",
-  "short": "Chronisch lymphatische Leukämie (Monotherapie) bei Patienten mit del17p/TP53mut und nach Therapieversagen unter einem BCRi",
-  "status": "automatisch"
+  "short": "CLL mit 17p-Deletion/TP53-Mutation bzw. nach Versagen eines BCR-Inhibitors, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20764.02|Venclyxto": {
   "hash": "6a3703e24b",
-  "short": "Chronisch lymphatische Leukämie in Kombination mit Rituximab",
-  "status": "automatisch"
+  "short": "CLL 2L+, Kombination mit Rituximab",
+  "status": "KI, ungeprüft"
  },
  "20764.03|Venclyxto": {
   "hash": "d0888d4690",
-  "short": "Akute myeolische Leukämie in Kombination mit Azacitidin oder Decitabin",
-  "status": "automatisch"
+  "short": "1L AML ohne Eignung für intensive Chemotherapie, Kombination mit Azacitidin oder Decitabin",
+  "status": "KI, ungeprüft"
  },
  "20764.04|Venclyxto": {
   "hash": "548d278df4",
-  "short": "Chronisch lymphatische Leukämie in Kombination mit Obinutuzumab",
-  "status": "automatisch"
+  "short": "1L CLL mit Komorbiditäten, Kombination mit Obinutuzumab",
+  "status": "KI, ungeprüft"
  },
  "20791.01|Imfinzi": {
   "hash": "98bf64d308",
-  "short": "Nicht-kleinzelliges Lungenkarzinom (NSCLC)",
-  "status": "automatisch"
+  "short": "NSCLC Stadium III, nicht resezierbar, Konsolidierung nach Radiochemotherapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20791.02|Imfinzi": {
   "hash": "e61ae869aa",
-  "short": "Kleinzelliges Lungenkarzinom (ES-SCLC) Als Erstlinienbehandlung in Kombination mit Etoposid und entweder Carboplatin oder Cisplatin von Patienten mit …",
-  "status": "automatisch"
+  "short": "1L kleinzelliges Lungenkarzinom (ES-SCLC), Kombination mit Etoposid und Carbo-/Cisplatin",
+  "status": "KI, ungeprüft"
  },
  "20791.03|Imfinzi": {
   "hash": "6890078b01",
-  "short": "Biliäres Karzinom (BTC)",
-  "status": "automatisch"
+  "short": "1L biliäres Karzinom, Kombination mit Gemcitabin und Cisplatin",
+  "status": "KI, ungeprüft"
  },
  "20791.04|Imfinzi": {
   "hash": "7741ceb734",
-  "short": "Hepatozelluläres Karzinom (HCC)",
-  "status": "automatisch"
+  "short": "1L hepatozelluläres Karzinom, inoperabel, Kombination mit Tremelimumab",
+  "status": "KI, ungeprüft"
  },
  "20791.05|Imfinzi": {
   "hash": "57245662e5",
-  "short": "Blasenkrebs (MIBC)",
-  "status": "automatisch"
+  "short": "Muskelinvasives Blasenkarzinom, perioperativ, Kombination mit Cisplatin/Gemcitabin, danach Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20791.06|Imfinzi": {
   "hash": "4c0a277a33",
-  "short": "Kleinzelliges Lungenkarzinom (LS-SCLC)",
-  "status": "automatisch"
+  "short": "Kleinzelliges Lungenkarzinom limited stage, Konsolidierung nach Radiochemotherapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20815.01|Truxima": {
   "hash": "91931d5e35",
@@ -911,8 +911,8 @@
  },
  "20815.02|Truxima": {
   "hash": "a7cc08eb1a",
-  "short": "Autoimmunerkrankungen",
-  "status": "automatisch"
+  "short": "Autoimmunerkrankungen (rheumatoide Arthritis, ANCA-Vaskulitis u. a.)",
+  "status": "KI, ungeprüft"
  },
  "20815.03|Truxima": {
   "hash": "24c5f98809",
@@ -921,28 +921,28 @@
  },
  "20815.04|Truxima": {
   "hash": "9771398006",
-  "short": "Kombination",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Lenalidomid",
+  "status": "KI, ungeprüft"
  },
  "20818.01|Hemlibra": {
   "hash": "02f3130118",
-  "short": "Patienten mit Hämophilie A mit Hemmkörpern",
-  "status": "automatisch"
+  "short": "Hämophilie A mit FVIII-Hemmkörpern (>5 BU), Prophylaxe",
+  "status": "KI, ungeprüft"
  },
  "20818.02|Hemlibra": {
   "hash": "a21f1f233f",
-  "short": "Patienten mit schwerer Hämophilie A ohne Hemmkörper",
-  "status": "automatisch"
+  "short": "Schwere Hämophilie A ohne Hemmkörper (FVIII <1%), Prophylaxe",
+  "status": "KI, ungeprüft"
  },
  "20818.03|Hemlibra": {
   "hash": "5ca526c117",
-  "short": "Patienten mit moderater Hämophilie A ohne Hemmkörper bis zum vollendeten 20. Altersjahr",
-  "status": "automatisch"
+  "short": "Moderate Hämophilie A ohne Hemmkörper mit schwerem Blutungsphänotyp, Prophylaxe (bis 20 Jahre)",
+  "status": "KI, ungeprüft"
  },
  "20818.04|Hemlibra": {
   "hash": "b3e24071f6",
-  "short": "Patienten mit moderater Hämophilie A ohne Hemmkörper ab dem Alter von 21 Jahren",
-  "status": "automatisch"
+  "short": "Moderate Hämophilie A ohne Hemmkörper, Prophylaxe (ab 21 Jahren, nach ≥1 Jahr FVIII-Prophylaxe)",
+  "status": "KI, ungeprüft"
  },
  "20820.01|Rixathon": {
   "hash": "92b1e08ee0",
@@ -951,8 +951,8 @@
  },
  "20820.02|Rixathon": {
   "hash": "f3ba7d8192",
-  "short": "Autoimmunerkrankungen",
-  "status": "automatisch"
+  "short": "Autoimmunerkrankungen (rheumatoide Arthritis, ANCA-Vaskulitis u. a.)",
+  "status": "KI, ungeprüft"
  },
  "20820.03|Rixathon": {
   "hash": "21469d1494",
@@ -961,8 +961,8 @@
  },
  "20820.04|Rixathon": {
   "hash": "6ed0f3bc3d",
-  "short": "Kombination",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Lenalidomid",
+  "status": "KI, ungeprüft"
  },
  "20839.01|Verzenios": {
   "hash": "ca51ef0673",
@@ -981,38 +981,38 @@
  },
  "20839.04|Verzenios": {
   "hash": "b5ab7059ab",
-  "short": "Früher Brustkrebs (adjuvant)",
-  "status": "automatisch"
+  "short": "Frühes Mammakarzinom HR+/HER2−, Hochrisiko, adjuvant, Kombination mit endokriner Therapie",
+  "status": "KI, ungeprüft"
  },
  "20852.01|Lynparza": {
   "hash": "5db58d3d65",
-  "short": "Ovarialkarzinom nach Erstlinienchemotherapie Monotherapie",
-  "status": "automatisch"
+  "short": "Ovarialkarzinom FIGO III/IV, BRCA-mutiert, Erhaltung nach 1L-Platin-Chemotherapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20852.02|Lynparza": {
   "hash": "cb7b7616e9",
-  "short": "Ovarialkarzinom nach Erstlinienchemotherapie Kombinationstherapie mit Bevacizumab",
-  "status": "automatisch"
+  "short": "Ovarialkarzinom FIGO III/IV, BRCA/HRD-positiv, Erhaltung nach 1L, Kombination mit Bevacizumab",
+  "status": "KI, ungeprüft"
  },
  "20852.03|Lynparza": {
   "hash": "3ab034c109",
-  "short": "Ovarialkarzinom mit platin-sensitivem Rezidiv",
-  "status": "automatisch"
+  "short": "Ovarialkarzinom BRCA-mutiert, platinsensitives Rezidiv, Erhaltung nach Platin-Chemotherapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20852.04|Lynparza": {
   "hash": "c425ce14c0",
-  "short": "Frühes Hochrisiko-Mammakarzinom",
-  "status": "automatisch"
+  "short": "Frühes Mammakarzinom HER2−, gBRCA-mutiert, Hochrisiko, adjuvant, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20852.05|Lynparza": {
   "hash": "2f1e401857",
-  "short": "Pankreaskarzinom nach Erstlinientherapie",
-  "status": "automatisch"
+  "short": "Pankreaskarzinom metastasiert, gBRCA-mutiert, Erhaltung nach 1L-Platin-Chemotherapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20852.06|Lynparza": {
   "hash": "c75c041960",
-  "short": "Prostatakarzinom",
-  "status": "automatisch"
+  "short": "mCRPC BRCA-mutiert nach neuer Hormontherapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "20874.01|Braftovi": {
   "hash": "a39ebab6a3",
@@ -1041,8 +1041,8 @@
  },
  "20923.01|Takhzyro": {
   "hash": "6b924f1ff8",
-  "short": "In Monotherapie zur Langzeitprophylaxe von Attacken des hereditären Angioödems (HAE) vom Typ I oder Typ II bei Patienten ab 12 Jahren, die trotz on-demand",
-  "status": "automatisch"
+  "short": "Hereditäres Angioödem Typ I/II, Langzeitprophylaxe (ab 12 Jahren, ≥2 Attacken/Monat)",
+  "status": "KI, ungeprüft"
  },
  "20952.01|Lorviqua": {
   "hash": "f8c6ad3be7",
@@ -1051,8 +1051,8 @@
  },
  "20966.01|Trazimera": {
   "hash": "3865b1a79a",
-  "short": "In Kombination mit Pertuzumab (PERJETA) als adjuvante Therapie des Mammakarzinoms",
-  "status": "automatisch"
+  "short": "Mammakarzinom HER2-positiv, adjuvant, Kombination mit Pertuzumab",
+  "status": "KI, ungeprüft"
  },
  "20966.02|Trazimera": {
   "hash": "865c7afd51",
@@ -1081,43 +1081,43 @@
  },
  "21011.01|Imbruvica": {
   "hash": "71b7f010b5",
-  "short": "1L chronisch lymphatische Leukämie, uIGHV (CLL, Monotherapie)",
-  "status": "automatisch"
+  "short": "1L CLL mit unmutiertem IGHV, ≥65 Jahre, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21011.02|Imbruvica": {
   "hash": "dac7ab82d4",
-  "short": "1L chronisch lymphatische Leukämie, uIGHV (CLL, Kombinationstherapie)",
-  "status": "automatisch"
+  "short": "1L CLL mit unmutiertem IGHV, ≤70 Jahre, Kombination mit Rituximab",
+  "status": "KI, ungeprüft"
  },
  "21011.03|Imbruvica": {
   "hash": "beca319a93",
-  "short": "1L chronisch lymphatische Leukämie, 17p-Deletion oder TP53-Mutation (CLL, Monotherapie)",
-  "status": "automatisch"
+  "short": "1L CLL mit 17p-Deletion oder TP53-Mutation, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21011.04|Imbruvica": {
   "hash": "c601f6dcd3",
-  "short": "2L+ chronisch lymphatische Leukämie (CLL, Monotherapie)",
-  "status": "automatisch"
+  "short": "CLL 2L+, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21011.05|Imbruvica": {
   "hash": "3635431800",
-  "short": "Morbus Waldenström (MW, Monotherapie)",
-  "status": "automatisch"
+  "short": "Morbus Waldenström (1L ohne Chemoimmuntherapie-Option oder 2L+), Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21011.06|Imbruvica": {
   "hash": "1c88634e98",
-  "short": "Morbus Waldenström (MW, Kombinationstherapie) Kombinationstherapie Ibrutinib + Rituximab",
-  "status": "automatisch"
+  "short": "Morbus Waldenström ab 1L, Kombination mit Rituximab",
+  "status": "KI, ungeprüft"
  },
  "21011.07|Imbruvica": {
   "hash": "851f71f5ee",
-  "short": "Mantelzelllymphom (MCL, Monotherapie)",
-  "status": "automatisch"
+  "short": "Mantelzelllymphom R/R, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21018.01|Kanjinti": {
   "hash": "28fd7e9e54",
-  "short": "In Kombination mit Pertuzumab (PERJETA) als adjuvante Therapie des Mammakarzinoms",
-  "status": "automatisch"
+  "short": "Mammakarzinom HER2-positiv, adjuvant, Kombination mit Pertuzumab",
+  "status": "KI, ungeprüft"
  },
  "21018.02|Kanjinti": {
   "hash": "852b6e4aab",
@@ -1136,38 +1136,38 @@
  },
  "21068.02|Nubeqa": {
   "hash": "bf9c4cd23c",
-  "short": "MHSPC in Kombination mit Docetaxel",
-  "status": "automatisch"
+  "short": "mHSPC hochvolumig/Hochrisiko, Kombination mit Docetaxel und ADT",
+  "status": "KI, ungeprüft"
  },
  "21084.01|Mvasi": {
   "hash": "20ffdf3d82",
-  "short": "Kolorektalkarzinom",
-  "status": "automatisch"
+  "short": "Metastasiertes Kolorektalkarzinom, Kombination mit Fluoropyrimidin-basierter Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21084.02|Mvasi": {
   "hash": "9b1f943b03",
-  "short": "Lungenkarzinom",
-  "status": "automatisch"
+  "short": "1L NSCLC nicht-plattenepithelial, fortgeschritten/metastasiert, Kombination mit Platin-Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21084.03|Mvasi": {
   "hash": "ef9d8094ec",
-  "short": "Nierenzellkarzinom",
-  "status": "automatisch"
+  "short": "1L Nierenzellkarzinom nach Nephrektomie, Kombination mit Interferon alfa-2a",
+  "status": "KI, ungeprüft"
  },
  "21084.04|Mvasi": {
   "hash": "83404f2dd9",
-  "short": "Mammakarzinom",
-  "status": "automatisch"
+  "short": "1L Mammakarzinom HER2-negativ, lokal rezidivierend/metastasiert, Kombination mit Paclitaxel",
+  "status": "KI, ungeprüft"
  },
  "21084.05|Mvasi": {
   "hash": "d011cc31c4",
-  "short": "Ovarialkarzinom",
-  "status": "automatisch"
+  "short": "Ovarialkarzinom (1L FIGO III/IV und platinsensitives/-resistentes Rezidiv), Kombination mit Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21084.06|Mvasi": {
   "hash": "ef8dbf0c36",
-  "short": "Zervixkarzinom",
-  "status": "automatisch"
+  "short": "Zervixkarzinom persistierend/rezidivierend/metastasiert, Kombination mit Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21084.07|Mvasi": {
   "hash": "464548063d",
@@ -1181,8 +1181,8 @@
  },
  "21084.09|Mvasi": {
   "hash": "43984fe569",
-  "short": "Ovarialkarzinom nach Erstlinienchemotherapie Kombinationstherapie mit Lynparza (Olaparib)",
-  "status": "automatisch"
+  "short": "Ovarialkarzinom FIGO III/IV, BRCA/HRD-positiv, Erhaltung nach 1L, Kombination mit Olaparib",
+  "status": "KI, ungeprüft"
  },
  "21084.10|Mvasi": {
   "hash": "c4a1bf83c3",
@@ -1191,8 +1191,8 @@
  },
  "21087.01|Ogivri": {
   "hash": "b29ed8958b",
-  "short": "In Kombination mit Pertuzumab (PERJETA) als adjuvante Therapie des Mammakarzinoms",
-  "status": "automatisch"
+  "short": "Mammakarzinom HER2-positiv, adjuvant, Kombination mit Pertuzumab",
+  "status": "KI, ungeprüft"
  },
  "21087.02|Ogivri": {
   "hash": "e7d9a6707b",
@@ -1201,33 +1201,33 @@
  },
  "21090.01|Zirabev": {
   "hash": "43ff204685",
-  "short": "Kolorektalkarzinom",
-  "status": "automatisch"
+  "short": "Metastasiertes Kolorektalkarzinom, Kombination mit Fluoropyrimidin-basierter Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21090.02|Zirabev": {
   "hash": "b86d3a94f5",
-  "short": "Lungenkarzinom",
-  "status": "automatisch"
+  "short": "1L NSCLC nicht-plattenepithelial, fortgeschritten/metastasiert, Kombination mit Platin-Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21090.03|Zirabev": {
   "hash": "427373643e",
-  "short": "Nierenzellkarzinom",
-  "status": "automatisch"
+  "short": "1L Nierenzellkarzinom nach Nephrektomie, Kombination mit Interferon alfa-2a",
+  "status": "KI, ungeprüft"
  },
  "21090.04|Zirabev": {
   "hash": "4663f6bc7f",
-  "short": "Mammakarzinom",
-  "status": "automatisch"
+  "short": "1L Mammakarzinom HER2-negativ, lokal rezidivierend/metastasiert, Kombination mit Paclitaxel",
+  "status": "KI, ungeprüft"
  },
  "21090.05|Zirabev": {
   "hash": "c0b462c318",
-  "short": "Ovarialkarzinom",
-  "status": "automatisch"
+  "short": "Ovarialkarzinom (1L FIGO III/IV und platinsensitives/-resistentes Rezidiv), Kombination mit Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21090.06|Zirabev": {
   "hash": "3f9e13e3a3",
-  "short": "Zervixkarzinom",
-  "status": "automatisch"
+  "short": "Zervixkarzinom persistierend/rezidivierend/metastasiert, Kombination mit Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21090.07|Zirabev": {
   "hash": "b0871fcd92",
@@ -1236,8 +1236,8 @@
  },
  "21090.08|Zirabev": {
   "hash": "8563f1a190",
-  "short": "Ovarialkarzinom nach Erstlinienchemotherapie Kombinationstherapie mit Lynparza (Olaparib)",
-  "status": "automatisch"
+  "short": "Ovarialkarzinom FIGO III/IV, BRCA/HRD-positiv, Erhaltung nach 1L, Kombination mit Olaparib",
+  "status": "KI, ungeprüft"
  },
  "21090.09|Zirabev": {
   "hash": "5f7a8c146d",
@@ -1251,38 +1251,38 @@
  },
  "21099.01|Sarclisa": {
   "hash": "b30fa41af1",
-  "short": "In Kombination mit Pomalidomid und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom R/R nach ≥2 Vortherapien, Kombination mit Pomalidomid und Dexamethason (IsaPd)",
+  "status": "KI, ungeprüft"
  },
  "21099.02|Sarclisa": {
   "hash": "ec66262d64",
-  "short": "In Kombination mit Carfilzomib und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom nach 1–3 Vortherapien, Kombination mit Carfilzomib und Dexamethason (IsaKd)",
+  "status": "KI, ungeprüft"
  },
  "21099.03|Sarclisa": {
   "hash": "8be975df97",
-  "short": "In Kombination mit Bortezomib, Lenalidomid und Dexamethason",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Bortezomib, Lenalidomid und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21100.01|Libtayo": {
   "hash": "ea6bb1fa85",
-  "short": "1L nicht-kleinzelliges Bronchialkarzinom (NSCLC), Monotherapie",
-  "status": "automatisch"
+  "short": "1L NSCLC, PD-L1 ≥50%, ohne EGFR/ALK/ROS1, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21100.02|Libtayo": {
   "hash": "90f16fab62",
-  "short": "Kutanes Plattenepithelkarzinom",
-  "status": "automatisch"
+  "short": "Kutanes Plattenepithelkarzinom metastasiert/lokal fortgeschritten, nicht kurativ behandelbar, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21100.03|Libtayo": {
   "hash": "8c6cb937d9",
-  "short": "1L nicht-plattenepitheliales NSCLC, in Kombination mit einer platinbasierten Chemotherapie",
-  "status": "automatisch"
+  "short": "1L NSCLC nicht-plattenepithelial, PD-L1 ≥1%, ohne EGFR/ALK/ROS1, Kombination mit Platin-Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21100.04|Libtayo": {
   "hash": "4c57e9a2f3",
-  "short": "1L plattenepitheliales NSCLC, in Kombination mit einer platinbasierten Chemotherapie",
-  "status": "automatisch"
+  "short": "1L NSCLC plattenepithelial, Kombination mit Platin-Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21103.01|Xospata": {
   "hash": "20d87b7a81",
@@ -1296,8 +1296,8 @@
  },
  "21109.01|Ogivri": {
   "hash": "46adfac5bf",
-  "short": "In Kombination mit Pertuzumab (PERJETA) als adjuvante Therapie des Mammakarzinoms",
-  "status": "automatisch"
+  "short": "Mammakarzinom HER2-positiv, adjuvant, Kombination mit Pertuzumab",
+  "status": "KI, ungeprüft"
  },
  "21109.02|Ogivri": {
   "hash": "e7d9a6707b",
@@ -1366,13 +1366,13 @@
  },
  "21183.01|Rozlytrek": {
   "hash": "2be5f8edbb",
-  "short": "Solide Tumoren",
-  "status": "automatisch"
+  "short": "Solide Tumoren mit NTRK-Genfusion, metastasiert/inoperabel (ab 12 Jahren), Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21183.02|Rozlytrek": {
   "hash": "4c0a496b54",
-  "short": "Nicht-kleinzelliges Bronchialkarzinom (NSCLC)",
-  "status": "automatisch"
+  "short": "NSCLC ROS1-positiv, metastasiert, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21205.01|Alunbrig": {
   "hash": "ce5c22bc8c",
@@ -1396,13 +1396,13 @@
  },
  "21206.01|Phesgo": {
   "hash": "1bebd72ef0",
-  "short": "Metastasiertes Mammakarzinom",
-  "status": "automatisch"
+  "short": "1L Mammakarzinom HER2-positiv, metastasiert, Kombination mit Docetaxel",
+  "status": "KI, ungeprüft"
  },
  "21206.02|Phesgo": {
   "hash": "e8816cf71a",
-  "short": "Neoadjuvante Therapie des Mammakarzinoms",
-  "status": "automatisch"
+  "short": "Mammakarzinom HER2-positiv, neoadjuvant, Kombination mit Docetaxel (± Carboplatin)",
+  "status": "KI, ungeprüft"
  },
  "21206.03|Phesgo": {
   "hash": "0fc773b176",
@@ -1531,33 +1531,33 @@
  },
  "21272.01|Oyavas": {
   "hash": "3c0789a697",
-  "short": "Kolorektalkarzinom",
-  "status": "automatisch"
+  "short": "Metastasiertes Kolorektalkarzinom, Kombination mit Fluoropyrimidin-basierter Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21272.02|Oyavas": {
   "hash": "13e491c137",
-  "short": "Lungenkarzinom",
-  "status": "automatisch"
+  "short": "1L NSCLC nicht-plattenepithelial, fortgeschritten/metastasiert, Kombination mit Platin-Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21272.03|Oyavas": {
   "hash": "f6dbee81b1",
-  "short": "Nierenzellkarzinom",
-  "status": "automatisch"
+  "short": "1L Nierenzellkarzinom nach Nephrektomie, Kombination mit Interferon alfa-2a",
+  "status": "KI, ungeprüft"
  },
  "21272.04|Oyavas": {
   "hash": "44cdad5187",
-  "short": "Mammakarzinom",
-  "status": "automatisch"
+  "short": "1L Mammakarzinom HER2-negativ, lokal rezidivierend/metastasiert, Kombination mit Paclitaxel",
+  "status": "KI, ungeprüft"
  },
  "21272.05|Oyavas": {
   "hash": "2d20595a62",
-  "short": "Ovarialkarzinom",
-  "status": "automatisch"
+  "short": "Ovarialkarzinom (1L FIGO III/IV und platinsensitives/-resistentes Rezidiv), Kombination mit Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21272.06|Oyavas": {
   "hash": "0d4b0667c7",
-  "short": "Zervixkarzinom",
-  "status": "automatisch"
+  "short": "Zervixkarzinom persistierend/rezidivierend/metastasiert, Kombination mit Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21272.07|Oyavas": {
   "hash": "d63776b39d",
@@ -1566,8 +1566,8 @@
  },
  "21272.09|Oyavas": {
   "hash": "3c24972d6a",
-  "short": "Ovarialkarzinom nach Erstlinienchemotherapie Kombinationstherapie mit Lynparza (Olaparib)",
-  "status": "automatisch"
+  "short": "Ovarialkarzinom FIGO III/IV, BRCA/HRD-positiv, Erhaltung nach 1L, Kombination mit Olaparib",
+  "status": "KI, ungeprüft"
  },
  "21272.10|Oyavas": {
   "hash": "433894588d",
@@ -1576,8 +1576,8 @@
  },
  "21276.01|Polivy": {
   "hash": "a5860be686",
-  "short": "Rezidiviertem oder refraktärem diffusem grosszelligem B-Zell-Lymphom (DLBCL) in Kombination mit Rituximab und Bendamustin",
-  "status": "automatisch"
+  "short": "DLBCL R/R ohne SZT-Option, Kombination mit Rituximab und Bendamustin",
+  "status": "KI, ungeprüft"
  },
  "21282.01|Tabrecta": {
   "hash": "60d9f0ae7e",
@@ -1591,13 +1591,13 @@
  },
  "21290.01|Trodelvy": {
   "hash": "e129d31ce6",
-  "short": "Triple-negatives Mammakarzinom (TNBC)",
-  "status": "automatisch"
+  "short": "TNBC fortgeschritten/metastasiert nach ≥2 Vortherapien, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21290.02|Trodelvy": {
   "hash": "c4d36957e0",
-  "short": "HR+/HER2- Mammakarzinom",
-  "status": "automatisch"
+  "short": "Mammakarzinom HR+/HER2− metastasiert nach CDK4/6-Inhibitor und ≥2 Chemotherapielinien, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21303.01|Pemazyre": {
   "hash": "2f1ae0295e",
@@ -1606,8 +1606,8 @@
  },
  "21304.01|Herzuma": {
   "hash": "ea3c1965bf",
-  "short": "In Kombination mit Pertuzumab (PERJETA) als adjuvante Therapie des Mammakarzinoms",
-  "status": "automatisch"
+  "short": "Mammakarzinom HER2-positiv, adjuvant, Kombination mit Pertuzumab",
+  "status": "KI, ungeprüft"
  },
  "21304.02|Herzuma": {
   "hash": "59bc3a1c89",
@@ -1636,38 +1636,38 @@
  },
  "21312.08|Lenalidomid Sandoz": {
   "hash": "f345922e85",
-  "short": "In Kombination mit Elotuzumab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom nach ≥2 Vortherapien, Kombination mit Elotuzumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21312.09|Lenalidomid Sandoz": {
   "hash": "285baadc15",
-  "short": "In Kombination mit Ixazomib und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Ixazomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21312.11|Lenalidomid Sandoz": {
   "hash": "c8d31f1e8b",
-  "short": "In Kombination mit Tafasitamab",
-  "status": "automatisch"
+  "short": "DLBCL R/R ohne SZT-Option, Kombination mit Tafasitamab",
+  "status": "KI, ungeprüft"
  },
  "21312.12|Lenalidomid Sandoz": {
   "hash": "c155199af3",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21312.13|Lenalidomid Sandoz": {
   "hash": "d75a92066e",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21312.14|Lenalidomid Sandoz": {
   "hash": "e3b2819b6f",
-  "short": "In Kombination mit Isatuximab und Bortezomib und Dexamethason)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Isatuximab, Bortezomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21312.15|Lenalidomid Sandoz": {
   "hash": "bf0cf20d33",
-  "short": "In Kombination mit DARZALEX SC, Bortezomib und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, Kombination mit Daratumumab s.c., Bortezomib und Dexamethason (D-VRd)",
+  "status": "KI, ungeprüft"
  },
  "21312.16|Lenalidomid Sandoz": {
   "hash": "6db99abe8d",
@@ -1676,8 +1676,8 @@
  },
  "21312.17|Lenalidomid Sandoz": {
   "hash": "57ea6e18d4",
-  "short": "In Kombination mit Tafasitamab und Rituximab",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
+  "status": "KI, ungeprüft"
  },
  "21316.01|Abirateron Sandoz": {
   "hash": "301aa444b5",
@@ -1691,18 +1691,18 @@
  },
  "21338.01|Enhertu": {
   "hash": "c32c64e3cd",
-  "short": "HER2-positiver Brustkrebs",
-  "status": "automatisch"
+  "short": "Mammakarzinom HER2-positiv, inoperabel/metastasiert, nach ≥1 Anti-HER2-Regime, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21338.02|Enhertu": {
   "hash": "36aafdb93c",
-  "short": "HER2-positiver Brustkrebs (3L+)",
-  "status": "automatisch"
+  "short": "Mammakarzinom HER2-positiv, inoperabel/metastasiert, nach ≥2 Anti-HER2-Regimes, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21338.03|Enhertu": {
   "hash": "2c949170eb",
-  "short": "HER2-niedrig-exprimierender Brustkrebs (HER2-low Breast Cancer)",
-  "status": "automatisch"
+  "short": "Mammakarzinom HER2-low (IHC 1+ oder 2+/ISH−), inoperabel/metastasiert, nach Chemotherapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21341.01|Poteligeo": {
   "hash": "888f71da62",
@@ -1736,8 +1736,8 @@
  },
  "21373.02|Jemperli": {
   "hash": "c27f864a58",
-  "short": "Endometriumkarzinom (Kombination mit Platin- Chemotherapie)",
-  "status": "automatisch"
+  "short": "1L Endometriumkarzinom fortgeschritten/rezidivierend, Kombination mit Carboplatin und Paclitaxel",
+  "status": "KI, ungeprüft"
  },
  "21377.01|Lenalidomid BMS": {
   "hash": "667e224d43",
@@ -1761,28 +1761,28 @@
  },
  "21377.08|Lenalidomid BMS": {
   "hash": "ba30bd5b8a",
-  "short": "In Kombination mit Elotuzumab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom nach ≥2 Vortherapien, Kombination mit Elotuzumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21377.09|Lenalidomid BMS": {
   "hash": "a7147cb7db",
-  "short": "In Kombination mit Ixazomib und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Ixazomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21377.11|Lenalidomid BMS": {
   "hash": "e934c487c8",
-  "short": "In Kombination mit Tafasitamab",
-  "status": "automatisch"
+  "short": "DLBCL R/R ohne SZT-Option, Kombination mit Tafasitamab",
+  "status": "KI, ungeprüft"
  },
  "21377.12|Lenalidomid BMS": {
   "hash": "e621bd6396",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21377.13|Lenalidomid BMS": {
   "hash": "d96191e587",
-  "short": "LENALIDOMID ACCORD in Kombination mit DARZALEX / DARZALEX SC und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21377.14|Lenalidomid BMS": {
   "hash": "fe0392bbe6",
@@ -1791,8 +1791,8 @@
  },
  "21377.15|Lenalidomid BMS": {
   "hash": "63a4c1687a",
-  "short": "In Kombination mit DARZALEX SC, Bortezomib und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, Kombination mit Daratumumab s.c., Bortezomib und Dexamethason (D-VRd)",
+  "status": "KI, ungeprüft"
  },
  "21377.16|Lenalidomid BMS": {
   "hash": "6db99abe8d",
@@ -1801,8 +1801,8 @@
  },
  "21377.17|Lenalidomid BMS": {
   "hash": "c91e45f48d",
-  "short": "In Kombination mit Tafasitamab und Rituximab",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
+  "status": "KI, ungeprüft"
  },
  "21379.01|Lenalidomid-Teva": {
   "hash": "667e224d43",
@@ -1826,38 +1826,38 @@
  },
  "21379.08|Lenalidomid-Teva": {
   "hash": "6965345829",
-  "short": "In Kombination mit Elotuzumab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom nach ≥2 Vortherapien, Kombination mit Elotuzumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21379.09|Lenalidomid-Teva": {
   "hash": "b8c42465bc",
-  "short": "In Kombination mit Ixazomib und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Ixazomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21379.11|Lenalidomid-Teva": {
   "hash": "bec9eed2ce",
-  "short": "In Kombination mit Tafasitamab",
-  "status": "automatisch"
+  "short": "DLBCL R/R ohne SZT-Option, Kombination mit Tafasitamab",
+  "status": "KI, ungeprüft"
  },
  "21379.12|Lenalidomid-Teva": {
   "hash": "1a26e18baa",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21379.13|Lenalidomid-Teva": {
   "hash": "4862af50b9",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21379.14|Lenalidomid-Teva": {
   "hash": "52c10c9ea6",
-  "short": "In Kombination mit Isatuximab und Bortezomib und Dexamethason",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Isatuximab, Bortezomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21379.15|Lenalidomid-Teva": {
   "hash": "008136c471",
-  "short": "In Kombination mit DARZALEX SC, Bortezomib und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, Kombination mit Daratumumab s.c., Bortezomib und Dexamethason (D-VRd)",
+  "status": "KI, ungeprüft"
  },
  "21379.16|Lenalidomid-Teva": {
   "hash": "6db99abe8d",
@@ -1866,8 +1866,8 @@
  },
  "21379.17|Lenalidomid-Teva": {
   "hash": "89abdd52f5",
-  "short": "In Kombination mit Tafasitamab und Rituximab",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
+  "status": "KI, ungeprüft"
  },
  "21381.01|Lenalidomid Zentiva": {
   "hash": "667e224d43",
@@ -1891,38 +1891,38 @@
  },
  "21381.08|Lenalidomid Zentiva": {
   "hash": "988f5de86d",
-  "short": "In Kombination mit Elotuzumab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom nach ≥2 Vortherapien, Kombination mit Elotuzumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21381.09|Lenalidomid Zentiva": {
   "hash": "5fde4907d4",
-  "short": "In Kombination mit Ixazomib und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Ixazomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21381.11|Lenalidomid Zentiva": {
   "hash": "2847d287c0",
-  "short": "In Kombination mit Tafasitamab",
-  "status": "automatisch"
+  "short": "DLBCL R/R ohne SZT-Option, Kombination mit Tafasitamab",
+  "status": "KI, ungeprüft"
  },
  "21381.12|Lenalidomid Zentiva": {
   "hash": "ce83b2dab4",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21381.13|Lenalidomid Zentiva": {
   "hash": "806815cdcf",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21381.14|Lenalidomid Zentiva": {
   "hash": "40c8f080a8",
-  "short": "In Kombination mit Isatuximab und Bortezomib und Dexamethason",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Isatuximab, Bortezomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21381.15|Lenalidomid Zentiva": {
   "hash": "f23d0403d3",
-  "short": "In Kombination mit DARZALEX SC, Bortezomib und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, Kombination mit Daratumumab s.c., Bortezomib und Dexamethason (D-VRd)",
+  "status": "KI, ungeprüft"
  },
  "21381.16|Lenalidomid Zentiva": {
   "hash": "6db99abe8d",
@@ -1931,8 +1931,8 @@
  },
  "21381.17|Lenalidomid Zentiva": {
   "hash": "3e2f3efa44",
-  "short": "In Kombination mit Tafasitamab und Rituximab",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
+  "status": "KI, ungeprüft"
  },
  "21384.01|Lenalidomid Spirig HC": {
   "hash": "667e224d43",
@@ -1956,38 +1956,38 @@
  },
  "21384.08|Lenalidomid Spirig HC": {
   "hash": "1aa756ff7f",
-  "short": "In Kombination mit Elotuzumab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom nach ≥2 Vortherapien, Kombination mit Elotuzumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21384.09|Lenalidomid Spirig HC": {
   "hash": "dfcb5348bc",
-  "short": "In Kombination mit Ixazomib und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Ixazomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21384.11|Lenalidomid Spirig HC": {
   "hash": "2c723aa6a1",
-  "short": "In Kombination mit Tafasitamab",
-  "status": "automatisch"
+  "short": "DLBCL R/R ohne SZT-Option, Kombination mit Tafasitamab",
+  "status": "KI, ungeprüft"
  },
  "21384.12|Lenalidomid Spirig HC": {
   "hash": "a22eb24a58",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21384.13|Lenalidomid Spirig HC": {
   "hash": "85b4f4d702",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21384.14|Lenalidomid Spirig HC": {
   "hash": "e6fc2e5a3a",
-  "short": "In Kombination mit Isatuximab und Bortezomib und Dexamethason",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Isatuximab, Bortezomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21384.15|Lenalidomid Spirig HC": {
   "hash": "d4926152e9",
-  "short": "In Kombination mit DARZALEX SC, Bortezomib und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, Kombination mit Daratumumab s.c., Bortezomib und Dexamethason (D-VRd)",
+  "status": "KI, ungeprüft"
  },
  "21384.16|Lenalidomid Spirig HC": {
   "hash": "6db99abe8d",
@@ -1996,8 +1996,8 @@
  },
  "21384.17|Lenalidomid Spirig HC": {
   "hash": "e504410731",
-  "short": "In Kombination mit Tafasitamab und Rituximab",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
+  "status": "KI, ungeprüft"
  },
  "21390.01|Rybrevant": {
   "hash": "1bd89499f1",
@@ -2041,38 +2041,38 @@
  },
  "21398.08|Lenalidomid Accord": {
   "hash": "29a72ff558",
-  "short": "In Kombination mit Elotuzumab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom nach ≥2 Vortherapien, Kombination mit Elotuzumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21398.09|Lenalidomid Accord": {
   "hash": "4a5d3f61c6",
-  "short": "In Kombination mit Ixazomib und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Ixazomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21398.11|Lenalidomid Accord": {
   "hash": "c59a2f5604",
-  "short": "In Kombination mit Tafasitamab",
-  "status": "automatisch"
+  "short": "DLBCL R/R ohne SZT-Option, Kombination mit Tafasitamab",
+  "status": "KI, ungeprüft"
  },
  "21398.12|Lenalidomid Accord": {
   "hash": "246fa19f21",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21398.13|Lenalidomid Accord": {
   "hash": "d96191e587",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21398.14|Lenalidomid Accord": {
   "hash": "9ca70e5026",
-  "short": "In Kombination mit Isatuximab und Bortezomib und Dexamethason",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Isatuximab, Bortezomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21398.15|Lenalidomid Accord": {
   "hash": "ca0834fc07",
-  "short": "In Kombination mit DARZALEX SC, Bortezomib und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, Kombination mit Daratumumab s.c., Bortezomib und Dexamethason (D-VRd)",
+  "status": "KI, ungeprüft"
  },
  "21398.16|Lenalidomid Accord": {
   "hash": "6db99abe8d",
@@ -2081,18 +2081,18 @@
  },
  "21398.17|Lenalidomid Accord": {
   "hash": "5caa5c6a74",
-  "short": "In Kombination mit Tafasitamab und Rituximab",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
+  "status": "KI, ungeprüft"
  },
  "21401.01|Minjuvi": {
   "hash": "7ebc7bb8ff",
-  "short": "2L+ diffuses grosszelliges B-Zell-Lymphom (DLBCL) in Kombination mit Lenalidomid",
-  "status": "automatisch"
+  "short": "DLBCL R/R ohne SZT-Option, Kombination mit Lenalidomid, danach Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21401.02|Minjuvi": {
   "hash": "7d65a4527e",
-  "short": "2L+ Follikuläres Lymphom (FL) in Kombination mit Lenalidomid und Rituximab intravenös",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Lenalidomid und Rituximab",
+  "status": "KI, ungeprüft"
  },
  "21402.01|Koselugo": {
   "hash": "3684ecea62",
@@ -2126,38 +2126,38 @@
  },
  "21420.08|Lenalidomid Devatis": {
   "hash": "9444295111",
-  "short": "In Kombination mit Elotuzumab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom nach ≥2 Vortherapien, Kombination mit Elotuzumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21420.09|Lenalidomid Devatis": {
   "hash": "50c727de4b",
-  "short": "In Kombination mit Ixazomib und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Ixazomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21420.11|Lenalidomid Devatis": {
   "hash": "ee531f7253",
-  "short": "In Kombination mit Tafasitamab",
-  "status": "automatisch"
+  "short": "DLBCL R/R ohne SZT-Option, Kombination mit Tafasitamab",
+  "status": "KI, ungeprüft"
  },
  "21420.12|Lenalidomid Devatis": {
   "hash": "0a464d7abd",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21420.13|Lenalidomid Devatis": {
   "hash": "77a36afe53",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21420.14|Lenalidomid Devatis": {
   "hash": "ec29acbc71",
-  "short": "In Kombination mit Isatuximab und Bortezomib und Dexamethason",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Isatuximab, Bortezomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21420.15|Lenalidomid Devatis": {
   "hash": "f7479fca76",
-  "short": "In Kombination mit DARZALEX SC, Bortezomib und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, Kombination mit Daratumumab s.c., Bortezomib und Dexamethason (D-VRd)",
+  "status": "KI, ungeprüft"
  },
  "21420.16|Lenalidomid Devatis": {
   "hash": "6db99abe8d",
@@ -2166,8 +2166,8 @@
  },
  "21420.17|Lenalidomid Devatis": {
   "hash": "ed52cb36fa",
-  "short": "In Kombination mit Tafasitamab und Rituximab",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
+  "status": "KI, ungeprüft"
  },
  "21423.01|Abirateron Accord": {
   "hash": "854c961546",
@@ -2231,8 +2231,8 @@
  },
  "21597.01|Zejula": {
   "hash": "0519514d23",
-  "short": "Ovarialkarzinom mit platin-sensitivem Rezidiv (2L+)",
-  "status": "automatisch"
+  "short": "Ovarialkarzinom, platinsensitives Rezidiv, Erhaltung nach Platin-Chemotherapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21597.02|Zejula": {
   "hash": "bb4ea2d9b0",
@@ -2246,33 +2246,33 @@
  },
  "21617.01|Vegzelma": {
   "hash": "d1f7c6a1d7",
-  "short": "Kolorektalkarzinom",
-  "status": "automatisch"
+  "short": "Metastasiertes Kolorektalkarzinom, Kombination mit Fluoropyrimidin-basierter Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21617.02|Vegzelma": {
   "hash": "7234bbe447",
-  "short": "Lungenkarzinom",
-  "status": "automatisch"
+  "short": "1L NSCLC nicht-plattenepithelial, fortgeschritten/metastasiert, Kombination mit Platin-Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21617.03|Vegzelma": {
   "hash": "d8530fed98",
-  "short": "Nierenzellkarzinom",
-  "status": "automatisch"
+  "short": "1L Nierenzellkarzinom nach Nephrektomie, Kombination mit Interferon alfa-2a",
+  "status": "KI, ungeprüft"
  },
  "21617.04|Vegzelma": {
   "hash": "4baa94a08a",
-  "short": "Mammakarzinom",
-  "status": "automatisch"
+  "short": "1L Mammakarzinom HER2-negativ, lokal rezidivierend/metastasiert, Kombination mit Paclitaxel",
+  "status": "KI, ungeprüft"
  },
  "21617.05|Vegzelma": {
   "hash": "eab4ed6f96",
-  "short": "Ovarialkarzinom",
-  "status": "automatisch"
+  "short": "Ovarialkarzinom (1L FIGO III/IV und platinsensitives/-resistentes Rezidiv), Kombination mit Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21617.06|Vegzelma": {
   "hash": "3afb63806d",
-  "short": "Zervixkarzinom",
-  "status": "automatisch"
+  "short": "Zervixkarzinom persistierend/rezidivierend/metastasiert, Kombination mit Chemotherapie",
+  "status": "KI, ungeprüft"
  },
  "21617.07|Vegzelma": {
   "hash": "75f45d527e",
@@ -2286,8 +2286,8 @@
  },
  "21617.09|Vegzelma": {
   "hash": "99ec9f4547",
-  "short": "Ovarialkarzinom nach Erstlinienchemotherapie Kombinationstherapie mit Lynparza (Olaparib)",
-  "status": "automatisch"
+  "short": "Ovarialkarzinom FIGO III/IV, BRCA/HRD-positiv, Erhaltung nach 1L, Kombination mit Olaparib",
+  "status": "KI, ungeprüft"
  },
  "21617.10|Vegzelma": {
   "hash": "a11e9da014",
@@ -2316,38 +2316,38 @@
  },
  "21626.08|Lenalidomid Viatris": {
   "hash": "0796fb1d1d",
-  "short": "In Kombination mit Elotuzumab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom nach ≥2 Vortherapien, Kombination mit Elotuzumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21626.09|Lenalidomid Viatris": {
   "hash": "6aa8fbfcbe",
-  "short": "In Kombination mit Ixazomib und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Ixazomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21626.11|Lenalidomid Viatris": {
   "hash": "51a73e9cf8",
-  "short": "In Kombination mit Tafasitamab",
-  "status": "automatisch"
+  "short": "DLBCL R/R ohne SZT-Option, Kombination mit Tafasitamab",
+  "status": "KI, ungeprüft"
  },
  "21626.12|Lenalidomid Viatris": {
   "hash": "0a8bdfe3e3",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21626.13|Lenalidomid Viatris": {
   "hash": "b0ae5804a7",
-  "short": "In Kombination mit DARZALEX / DARZALEX SC und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Daratumumab und Dexamethason (DRd)",
+  "status": "KI, ungeprüft"
  },
  "21626.14|Lenalidomid Viatris": {
   "hash": "2c1b32bfd9",
-  "short": "In Kombination mit Isatuximab und Bortezomib und Dexamethason",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, nicht transplantationsfähig, Kombination mit Isatuximab, Bortezomib und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21626.15|Lenalidomid Viatris": {
   "hash": "2eb8fbd18c",
-  "short": "In Kombination mit DARZALEX SC, Bortezomib und Dexamethason (1L)",
-  "status": "automatisch"
+  "short": "1L Multiples Myelom, Kombination mit Daratumumab s.c., Bortezomib und Dexamethason (D-VRd)",
+  "status": "KI, ungeprüft"
  },
  "21626.16|Lenalidomid Viatris": {
   "hash": "6db99abe8d",
@@ -2356,8 +2356,8 @@
  },
  "21626.17|Lenalidomid Viatris": {
   "hash": "3040386eb6",
-  "short": "In Kombination mit Tafasitamab und Rituximab",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
+  "status": "KI, ungeprüft"
  },
  "21628.01|Cabazitaxel Sandoz": {
   "hash": "3ba1e6f238",
@@ -2406,8 +2406,8 @@
  },
  "21651.05|Calquence": {
   "hash": "8a570ec823",
-  "short": "1L chronisch lymphatische Leukämie, uIGHV (CLL, Kombinationstherapie)",
-  "status": "automatisch"
+  "short": "1L CLL mit unmutiertem IGHV, Kombination mit Venetoclax",
+  "status": "KI, ungeprüft"
  },
  "21672.01|Cabazitaxel Viatris": {
   "hash": "eae0802b6e",
@@ -2426,18 +2426,18 @@
  },
  "21692.01|Alhemo": {
   "hash": "793c85d84a",
-  "short": "Patienten mit Hämophilie A mit Hemmkörpern",
-  "status": "automatisch"
+  "short": "Hämophilie A mit FVIII-Hemmkörpern, Prophylaxe (ab 12 Jahren)",
+  "status": "KI, ungeprüft"
  },
  "21692.02|Alhemo": {
   "hash": "61a0cc6d74",
-  "short": "Patienten mit Hämophilie B mit Hemmkörpern",
-  "status": "automatisch"
+  "short": "Hämophilie B mit FIX-Hemmkörpern, Prophylaxe (ab 12 Jahren)",
+  "status": "KI, ungeprüft"
  },
  "21692.03|Alhemo": {
   "hash": "6b549b5751",
-  "short": "Patienten mit schwerer Hämophilie B ohne Hemmkörper",
-  "status": "automatisch"
+  "short": "Schwere Hämophilie B ohne Hemmkörper, Routineprophylaxe (ab 12 Jahren)",
+  "status": "KI, ungeprüft"
  },
  "21693.01|Jaypirca": {
   "hash": "c7b042ede9",
@@ -2506,8 +2506,8 @@
  },
  "21743.01|Qarziba": {
   "hash": "eafe064503",
-  "short": "Erstlinien-Postkonsolidierungstherapie des Neuroblastoms",
-  "status": "automatisch"
+  "short": "Hochrisiko-Neuroblastom (ab 12 Monaten), Postkonsolidierung in 1L, Kombination mit Isotretinoin",
+  "status": "KI, ungeprüft"
  },
  "21743.02|Qarziba": {
   "hash": "4e1e945748",
@@ -2541,18 +2541,18 @@
  },
  "21773.03|Pomalidomid Sandoz": {
   "hash": "327532863c",
-  "short": "In Kombination mit Daratumumab und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21773.04|Pomalidomid Sandoz": {
   "hash": "6983c9fd72",
-  "short": "In Kombination mit Isatuximab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom R/R nach ≥2 Vortherapien, Kombination mit Isatuximab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21781.01|Ebvallo Injektionsdispersion": {
   "hash": "44510c1669",
-  "short": "EBVALLO wird vergütet als Monotherapie für die",
-  "status": "automatisch"
+  "short": "R/R EBV-positive PTLD nach Vortherapie mit Rituximab, Monotherapie (ab 2 Jahren)",
+  "status": "KI, ungeprüft"
  },
  "21784.01|Fabhalta": {
   "hash": "24ff96793d",
@@ -2581,13 +2581,13 @@
  },
  "21805.03|Pomalidomid Spirig HC": {
   "hash": "584b6abd90",
-  "short": "In Kombination mit Daratumumab und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21805.04|Pomalidomid Spirig HC": {
   "hash": "9f50e04201",
-  "short": "In Kombination mit Isatuximab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom R/R nach ≥2 Vortherapien, Kombination mit Isatuximab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21806.01|Pomalidomid Zentiva": {
   "hash": "896a554616",
@@ -2596,13 +2596,13 @@
  },
  "21806.03|Pomalidomid Zentiva": {
   "hash": "1ca330ccac",
-  "short": "In Kombination mit Daratumumab und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21806.04|Pomalidomid Zentiva": {
   "hash": "c90910de89",
-  "short": "In Kombination mit Isatuximab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom R/R nach ≥2 Vortherapien, Kombination mit Isatuximab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21811.01|Nexpovio": {
   "hash": "4d023a61b6",
@@ -2631,18 +2631,18 @@
  },
  "21844.04|Tecentriq": {
   "hash": "3515987085",
-  "short": "NSCLC im Frühstadium, adjuvant",
-  "status": "automatisch"
+  "short": "NSCLC Stadium II–IIIA, PD-L1 ≥50%, adjuvant nach Resektion und Chemotherapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "21844.05|Tecentriq": {
   "hash": "6410d80e71",
-  "short": "1L nicht-plattenepitheliales NSCLC (in Kombination mit Nab-Paclitaxel und Carboplatin)",
-  "status": "automatisch"
+  "short": "1L NSCLC nicht-plattenepithelial, ohne EGFR/ALK, Kombination mit Nab-Paclitaxel und Carboplatin",
+  "status": "KI, ungeprüft"
  },
  "21844.06|Tecentriq": {
   "hash": "257537b4a0",
-  "short": "1L nicht-plattenepitheliales NSCLC (in Kombination mit Paclitaxel und Carboplatin)",
-  "status": "automatisch"
+  "short": "1L NSCLC nicht-plattenepithelial, ohne EGFR/ALK, Kombination mit Paclitaxel und Carboplatin (± Bevacizumab)",
+  "status": "KI, ungeprüft"
  },
  "21846.02|Decitabine Ideogen": {
   "hash": "1953bdca7a",
@@ -2666,8 +2666,8 @@
  },
  "21862.02|Ruxience": {
   "hash": "311192edd9",
-  "short": "Autoimmunerkrankungen",
-  "status": "automatisch"
+  "short": "Autoimmunerkrankungen (rheumatoide Arthritis, ANCA-Vaskulitis u. a.)",
+  "status": "KI, ungeprüft"
  },
  "21862.03|Ruxience": {
   "hash": "5949cd856e",
@@ -2676,8 +2676,8 @@
  },
  "21862.04|Ruxience": {
   "hash": "7c5beea315",
-  "short": "Kombination",
-  "status": "automatisch"
+  "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Lenalidomid",
+  "status": "KI, ungeprüft"
  },
  "21880.01|Pomalidomid-Teva": {
   "hash": "f4c39f66af",
@@ -2686,13 +2686,18 @@
  },
  "21880.03|Pomalidomid-Teva": {
   "hash": "534a750266",
-  "short": "In Kombination mit Daratumumab und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21880.04|Pomalidomid-Teva": {
   "hash": "c09709bd63",
-  "short": "In Kombination mit Isatuximab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom R/R nach ≥2 Vortherapien, Kombination mit Isatuximab und Dexamethason",
+  "status": "KI, ungeprüft"
+ },
+ "21880|Pomalidomid-Teva": {
+  "hash": "c09709bd63",
+  "short": "Multiples Myelom R/R nach ≥2 Vortherapien, Kombination mit Isatuximab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "21887.01|Hympavzi": {
   "hash": "aeeb903ae4",
@@ -2711,8 +2716,8 @@
  },
  "21934.01|Lazcluze": {
   "hash": "cc92b5ee5d",
-  "short": "1L NSCLC (in Kombination mit Amivantamab) Patienten können bis zum Auftreten einer Krankheitsprogression oder inakzeptabler Toxizität behandelt werden.",
-  "status": "automatisch"
+  "short": "1L NSCLC EGFR-mutiert (Exon-19-Deletion/L858R), Kombination mit Amivantamab",
+  "status": "KI, ungeprüft"
  },
  "21941.01|Doxorubicin Accord liposomal": {
   "hash": "1616329a71",
@@ -2731,38 +2736,38 @@
  },
  "22005.03|Pomalidomid Accord": {
   "hash": "3b169facd6",
-  "short": "In Kombination mit Daratumumab und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "22005.04|Pomalidomid Accord": {
   "hash": "b81876104f",
-  "short": "In Kombination mit Isatuximab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom R/R nach ≥2 Vortherapien, Kombination mit Isatuximab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "22012.03|Eltrombopag-Mepha": {
   "hash": "a9cb782034",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Erwachsene",
-  "status": "automatisch"
+  "short": "Chronische ITP (≥6 Monate) bei Erwachsenen, nach ungenügendem Ansprechen auf andere Therapien",
+  "status": "KI, ungeprüft"
  },
  "22012.04|Eltrombopag-Mepha": {
   "hash": "10515672b1",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Kinder ab 6 Jahren",
-  "status": "automatisch"
+  "short": "Chronische ITP (≥6 Monate) bei Kindern ab 6 Jahren, nach ungenügendem Ansprechen auf Vortherapie",
+  "status": "KI, ungeprüft"
  },
  "22029.01|Hetronifly": {
   "hash": "8eb97c23d1",
-  "short": "SCLC HETRONIFLY ist vergütet in Kombination mit Carboplatin und Etoposid für die Erstlinientherapie von Patienten mit fortgeschrittenem kleinzelligem …",
-  "status": "automatisch"
+  "short": "1L kleinzelliges Lungenkarzinom (ES-SCLC), Kombination mit Carboplatin und Etoposid",
+  "status": "KI, ungeprüft"
  },
  "22030.03|Eltrombopag Zentiva": {
   "hash": "a9cb782034",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Erwachsene",
-  "status": "automatisch"
+  "short": "Chronische ITP (≥6 Monate) bei Erwachsenen, nach ungenügendem Ansprechen auf andere Therapien",
+  "status": "KI, ungeprüft"
  },
  "22030.04|Eltrombopag Zentiva": {
   "hash": "10515672b1",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Kinder ab 6 Jahren",
-  "status": "automatisch"
+  "short": "Chronische ITP (≥6 Monate) bei Kindern ab 6 Jahren, nach ungenügendem Ansprechen auf Vortherapie",
+  "status": "KI, ungeprüft"
  },
  "22031.01|Nintedanib Zentiva": {
   "hash": "f186096a2b",
@@ -2856,23 +2861,23 @@
  },
  "22040.03|Eltrombopag NOBEL": {
   "hash": "a9cb782034",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Erwachsene",
-  "status": "automatisch"
+  "short": "Chronische ITP (≥6 Monate) bei Erwachsenen, nach ungenügendem Ansprechen auf andere Therapien",
+  "status": "KI, ungeprüft"
  },
  "22040.04|Eltrombopag NOBEL": {
   "hash": "10515672b1",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Kinder ab 6 Jahren",
-  "status": "automatisch"
+  "short": "Chronische ITP (≥6 Monate) bei Kindern ab 6 Jahren, nach ungenügendem Ansprechen auf Vortherapie",
+  "status": "KI, ungeprüft"
  },
  "22043.03|Eltrombopag Spirig HC": {
   "hash": "a9cb782034",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Erwachsene",
-  "status": "automatisch"
+  "short": "Chronische ITP (≥6 Monate) bei Erwachsenen, nach ungenügendem Ansprechen auf andere Therapien",
+  "status": "KI, ungeprüft"
  },
  "22043.04|Eltrombopag Spirig HC": {
   "hash": "10515672b1",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Kinder ab 6 Jahren",
-  "status": "automatisch"
+  "short": "Chronische ITP (≥6 Monate) bei Kindern ab 6 Jahren, nach ungenügendem Ansprechen auf Vortherapie",
+  "status": "KI, ungeprüft"
  },
  "22044.01|Nintedanib Spirig HC": {
   "hash": "f186096a2b",
@@ -2906,13 +2911,13 @@
  },
  "22046.03|Eltrombopag Accord": {
   "hash": "a9cb782034",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Erwachsene",
-  "status": "automatisch"
+  "short": "Chronische ITP (≥6 Monate) bei Erwachsenen, nach ungenügendem Ansprechen auf andere Therapien",
+  "status": "KI, ungeprüft"
  },
  "22046.04|Eltrombopag Accord": {
   "hash": "10515672b1",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Kinder ab 6 Jahren",
-  "status": "automatisch"
+  "short": "Chronische ITP (≥6 Monate) bei Kindern ab 6 Jahren, nach ungenügendem Ansprechen auf Vortherapie",
+  "status": "KI, ungeprüft"
  },
  "22079.01|Pomalidomid Devatis": {
   "hash": "b50c591327",
@@ -2921,13 +2926,13 @@
  },
  "22079.03|Pomalidomid Devatis": {
   "hash": "8baf4b2b51",
-  "short": "In Kombination mit Daratumumab und Dexamethason (2L+)",
-  "status": "automatisch"
+  "short": "Multiples Myelom 2L+, Kombination mit Daratumumab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "22079.04|Pomalidomid Devatis": {
   "hash": "0ed9bf3086",
-  "short": "In Kombination mit Isatuximab und Dexamethason",
-  "status": "automatisch"
+  "short": "Multiples Myelom R/R nach ≥2 Vortherapien, Kombination mit Isatuximab und Dexamethason",
+  "status": "KI, ungeprüft"
  },
  "22081.01|Ezmekly": {
   "hash": "1452136d3d",
@@ -2951,8 +2956,8 @@
  },
  "22095.01|Opdivo": {
   "hash": "5f6fa81fab",
-  "short": "Nicht-kleinzelliges Lungenkarzinom (NSCLC)",
-  "status": "automatisch"
+  "short": "NSCLC nach Chemotherapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "22095.02|Opdivo": {
   "hash": "8a3e5ee2ee",
@@ -2966,58 +2971,58 @@
  },
  "22095.04|Opdivo": {
   "hash": "e873d10f0a",
-  "short": "Nierenzellkarzinom (RCC)",
-  "status": "automatisch"
+  "short": "Nierenzellkarzinom nach antiangiogener Therapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "22095.05|Opdivo": {
   "hash": "80140f682a",
-  "short": "Plattenepithelkarzinom im Kopf-Hals-Bereich (SCCHN)",
-  "status": "automatisch"
+  "short": "HNSCC rezidivierend/metastasiert nach Platin-Chemotherapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "22095.07|Opdivo": {
   "hash": "55395e1e97",
-  "short": "Melanom adjuvant",
-  "status": "automatisch"
+  "short": "Melanom adjuvant nach Resektion (Stadium IIIB–IV), Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "22095.08|Opdivo": {
   "hash": "c474c40663",
-  "short": "Kolorektales Karzinom (CRC) mit dMMR/MSI-H",
-  "status": "automatisch"
+  "short": "Kolorektalkarzinom MSI-H/dMMR nach Fluoropyrimidin-Chemotherapie, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "22095.09|Opdivo": {
   "hash": "5d1981ddf8",
-  "short": "Ösophaguskarzinom oder Karzinom des gastroösophagealen Übergangs (OC oder GEJC) adjuvant",
-  "status": "automatisch"
+  "short": "Ösophagus-/GEJ-Karzinom adjuvant nach neoadjuvanter Radiochemotherapie und Resektion, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "22095.10|Opdivo": {
   "hash": "d1cba73eee",
-  "short": "Nierenzellkarzinom (RCC)",
-  "status": "automatisch"
+  "short": "1L Nierenzellkarzinom, Monotherapiephase s.c. nach Nivolumab/Ipilimumab",
+  "status": "KI, ungeprüft"
  },
  "22095.11|Opdivo": {
   "hash": "df56a7e44f",
-  "short": "Kolorektales Karzinom (CRC) mit dMMR/MSI-H",
-  "status": "automatisch"
+  "short": "Kolorektalkarzinom MSI-H/dMMR, Monotherapiephase s.c. nach Nivolumab/Ipilimumab",
+  "status": "KI, ungeprüft"
  },
  "22095.12|Opdivo": {
   "hash": "cb6b0d054a",
-  "short": "Muskel-invasives Urothelkarzinom (MIUC) adjuvant",
-  "status": "automatisch"
+  "short": "Muskelinvasives Urothelkarzinom, PD-L1 ≥1%, adjuvant nach R0-Resektion, Monotherapie",
+  "status": "KI, ungeprüft"
  },
  "22095.13|Opdivo": {
   "hash": "c8eef2d9a0",
-  "short": "Ösophageales Plattenepithelkarzinom (OSCC)",
-  "status": "automatisch"
+  "short": "1L Ösophagus-Plattenepithelkarzinom, PD-L1 ≥1%, Kombination mit Fluoropyrimidin/Cisplatin",
+  "status": "KI, ungeprüft"
  },
  "22095.16|Opdivo": {
   "hash": "9bf7b63efe",
-  "short": "Adenokarzinom des Magens, des gastroösophagealen Übergangs oder des distalen Ösophagus (GC/GEJC/OC)",
-  "status": "automatisch"
+  "short": "1L Adenokarzinom Magen/GEJ/Ösophagus, HER2−, Kombination mit Oxaliplatin/Fluoropyrimidin",
+  "status": "KI, ungeprüft"
  },
  "22095.18|Opdivo": {
   "hash": "57851710a8",
-  "short": "1L RCC in Kombination mit Cabozantinib (nicht Teil des einheitlichen Abrechnungspreises)",
-  "status": "automatisch"
+  "short": "1L Nierenzellkarzinom fortgeschritten, intermediäres/ungünstiges Risiko, Kombination mit Cabozantinib",
+  "status": "KI, ungeprüft"
  },
  "22097.01|Tranexamic acid Leman": {
   "hash": "6d9bc90359",
@@ -3031,8 +3036,8 @@
  },
  "22108.01|Takhzyro": {
   "hash": "4e9c5ddbfa",
-  "short": "In Monotherapie zur Langzeitprophylaxe von Attacken des hereditären Angioödems (HAE) vom Typ I oder Typ II bei Patienten ab 12 Jahren, die trotz on-demand",
-  "status": "automatisch"
+  "short": "Hereditäres Angioödem Typ I/II, Langzeitprophylaxe (ab 12 Jahren, ≥2 Attacken/Monat)",
+  "status": "KI, ungeprüft"
  },
  "22116.01|Evfraxy": {
   "hash": "675efc0687",
@@ -3061,13 +3066,13 @@
  },
  "22141.03|Eltrombopag Devatis": {
   "hash": "a9cb782034",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Erwachsene",
-  "status": "automatisch"
+  "short": "Chronische ITP (≥6 Monate) bei Erwachsenen, nach ungenügendem Ansprechen auf andere Therapien",
+  "status": "KI, ungeprüft"
  },
  "22141.04|Eltrombopag Devatis": {
   "hash": "10515672b1",
-  "short": "Immunthrombozytopenische Purpura (ITP) – Kinder ab 6 Jahren",
-  "status": "automatisch"
+  "short": "Chronische ITP (≥6 Monate) bei Kindern ab 6 Jahren, nach ungenügendem Ansprechen auf Vortherapie",
+  "status": "KI, ungeprüft"
  },
  "22145.01|Jubereq": {
   "hash": "96ebc384e3",
@@ -3081,8 +3086,8 @@
  },
  "22153.01|Paclitaxel-Albumin Accord": {
   "hash": "1992b28cf3",
-  "short": "Adenokarzinom des Pankreas",
-  "status": "automatisch"
+  "short": "1L Pankreas-Adenokarzinom, lokal fortgeschritten/metastasiert, Kombination mit Gemcitabin",
+  "status": "KI, ungeprüft"
  },
  "22153.02|Paclitaxel-Albumin Accord": {
   "hash": "6088c1a835",
@@ -3091,128 +3096,128 @@
  },
  "22159.01|Keytruda": {
   "hash": "4911bb59f8",
-  "short": "1L NSCLC (Monotherapie) KN024",
-  "status": "automatisch"
+  "short": "1L NSCLC metastasiert, PD-L1 TPS ≥50%, ohne EGFR/ALK, Monotherapie (KN024)",
+  "status": "KI, ungeprüft"
  },
  "22159.02|Keytruda": {
   "hash": "3303a883bb",
-  "short": "1L nicht-plattenepitheliales NSCLC (in Kombination mit Pemetrexed und Platin-Chemotherapie) KN189",
-  "status": "automatisch"
+  "short": "1L NSCLC nicht-plattenepithelial, ohne EGFR/ALK, Kombination mit Pemetrexed/Platin (KN189)",
+  "status": "KI, ungeprüft"
  },
  "22159.03|Keytruda": {
   "hash": "a928ef6c97",
-  "short": "1L plattenepitheliales NSCLC (in Kombination mit Carboplatin und Paclitaxel) KN407",
-  "status": "automatisch"
+  "short": "1L NSCLC plattenepithelial, Kombination mit Carboplatin und Paclitaxel (KN407)",
+  "status": "KI, ungeprüft"
  },
  "22159.04|Keytruda": {
   "hash": "d47e1a5f83",
-  "short": "2L NSCLC (Monotherapie) KN010",
-  "status": "automatisch"
+  "short": "NSCLC nach Chemotherapie, PD-L1-positiv, Monotherapie (KN010)",
+  "status": "KI, ungeprüft"
  },
  "22159.05|Keytruda": {
   "hash": "f14b4776aa",
-  "short": "Melanom (Monotherapie) KN006",
-  "status": "automatisch"
+  "short": "Melanom nicht resezierbar/metastasiert, Monotherapie (KN006)",
+  "status": "KI, ungeprüft"
  },
  "22159.06|Keytruda": {
   "hash": "968e365f07",
-  "short": "Melanom adjuvant (Monotherapie) KN054",
-  "status": "automatisch"
+  "short": "Melanom adjuvant nach Resektion (Lymphknotenbefall), Monotherapie (KN054)",
+  "status": "KI, ungeprüft"
  },
  "22159.07|Keytruda": {
   "hash": "2e08350589",
-  "short": "Urothelkarzinom (Monotherapie) KN045",
-  "status": "automatisch"
+  "short": "Urothelkarzinom nach Platin-Chemotherapie, Monotherapie (KN045)",
+  "status": "KI, ungeprüft"
  },
  "22159.08|Keytruda": {
   "hash": "73dfb3c416",
-  "short": "1L Plattenepithelkarzinom im Kopf- und Halsbereich (HNSCC) (in Kombination mit Platin- und 5-Fluorouracil (5-FU)-haltiger Chemotherapie) KN048",
-  "status": "automatisch"
+  "short": "1L HNSCC rezidivierend/metastasiert, PD-L1-positiv, Kombination mit Platin und 5-FU (KN048)",
+  "status": "KI, ungeprüft"
  },
  "22159.09|Keytruda": {
   "hash": "cbfcc99cb1",
-  "short": "Vorbehandelte Patienten mit einem Plattenepithelkarzinom im Kopf- und Halsbereich nach platinbasierter Chemotherapie (HNSCC) (Monotherapie) KN040",
-  "status": "automatisch"
+  "short": "HNSCC rezidivierend/metastasiert nach Platin-Chemotherapie, Monotherapie (KN040)",
+  "status": "KI, ungeprüft"
  },
  "22159.10|Keytruda": {
   "hash": "4dc7cc8324",
-  "short": "Klassisches Hodgkin-Lymphom (Monotherapie) bei erwachsenen Patienten KN204",
-  "status": "automatisch"
+  "short": "Klassisches Hodgkin-Lymphom R/R, Erwachsene, ohne SZT-Option, Monotherapie (KN204)",
+  "status": "KI, ungeprüft"
  },
  "22159.12|Keytruda": {
   "hash": "efb9ee7c0d",
-  "short": "3L Primäres mediastinales grosszelliges B-Zell-Lymphom (rrPMBCL) (Monotherapie) KN170",
-  "status": "automatisch"
+  "short": "PMBCL R/R nach ≥2 Vortherapien, Monotherapie (KN170)",
+  "status": "KI, ungeprüft"
  },
  "22159.13|Keytruda": {
   "hash": "25784c6634",
-  "short": "1L metastasiertes kolorektales Karzinom (CRC) mit hoher Mikrosatelliteninstabilität (MSI-H) (Monotherapie) KN177",
-  "status": "automatisch"
+  "short": "1L Kolorektalkarzinom metastasiert, MSI-H/dMMR, Monotherapie (KN177)",
+  "status": "KI, ungeprüft"
  },
  "22159.14|Keytruda": {
   "hash": "05974e1d1f",
-  "short": "2L nicht resezierbares metastasiertes kolorektales Karzinom (CRC) mit hoher Mikrosatelliteninstabilität (MSI-H) (Monotherapie) KN164",
-  "status": "automatisch"
+  "short": "Kolorektalkarzinom MSI-H/dMMR nach Fluoropyrimidin-Kombinationstherapie, Monotherapie (KN164)",
+  "status": "KI, ungeprüft"
  },
  "22159.15|Keytruda": {
   "hash": "65e91d4e6d",
-  "short": "2L Endometriumkarzinom, Magenkarzinom, Dünndarmkarzinom oder Gallengangskarzinom mit hoher Mikrosatelliteninstabilität (MSI-H) (Monotherapie) KN158",
-  "status": "automatisch"
+  "short": "Endometrium-, Magen-, Dünndarm- oder Gallengangskarzinom MSI-H/dMMR, 2L+, Monotherapie (KN158)",
+  "status": "KI, ungeprüft"
  },
  "22159.16|Keytruda": {
   "hash": "25dafc6120",
-  "short": "1L Persistierendes, rezidivierendes oder metastasiertes Zervixkarzinom (in Kombination mit Platin-Chemotherapie und Paclitaxel, mit oder ohne Bevacizumab) KN826",
-  "status": "automatisch"
+  "short": "1L Zervixkarzinom persistierend/rezidivierend/metastasiert, Kombination mit Platin/Paclitaxel ± Bevacizumab (KN826)",
+  "status": "KI, ungeprüft"
  },
  "22159.17|Keytruda": {
   "hash": "c4f838ab53",
-  "short": "Lokal rezidiverendes, nicht resezierbares oder metastasiertes triple-negatives Mammakarzinom (in Kombination mit Chemotherapie) KN355",
-  "status": "automatisch"
+  "short": "1L TNBC rezidivierend/metastasiert, PD-L1 CPS ≥10, Kombination mit Chemotherapie (KN355)",
+  "status": "KI, ungeprüft"
  },
  "22159.18|Keytruda": {
   "hash": "8532b464ce",
-  "short": "1L fortgeschrittenes Nierenzellkarzinom (RCC) (in Kombination mit Lenvatinib) KN581",
-  "status": "automatisch"
+  "short": "1L Nierenzellkarzinom fortgeschritten, intermediäres/ungünstiges Risiko, Kombination mit Lenvatinib (KN581)",
+  "status": "KI, ungeprüft"
  },
  "22159.19|Keytruda": {
   "hash": "2766e8757d",
-  "short": "2L Endometriumkarzinom (in Kombination mit Lenvatinib) (KN775)",
-  "status": "automatisch"
+  "short": "Endometriumkarzinom nicht MSI-H/dMMR nach Platin-Therapie, Kombination mit Lenvatinib (KN775)",
+  "status": "KI, ungeprüft"
  },
  "22159.20|Keytruda": {
   "hash": "c6ecfeb69b",
-  "short": "1L HER2+ Magenkarzinom oder Karzinom des gastroösophagealen Übergangs (GEJC) (in Kombination mit Trastuzumbab, Fluoropyrimidin und platinbasierter Chemotherapie) KN811",
-  "status": "automatisch"
+  "short": "1L Magen-/GEJ-Karzinom HER2-positiv, Kombination mit Trastuzumab und Fluoropyrimidin/Platin (KN811)",
+  "status": "KI, ungeprüft"
  },
  "22159.21|Keytruda": {
   "hash": "ae5e9a729a",
-  "short": "1L HER2- negatives Magenkarzinom oder Karzinom des gastroösophagealen Übergangs (GEJC) (in Kombination mit Fluoropyrimidin und platinbasierter Chemotherapie KN859",
-  "status": "automatisch"
+  "short": "1L Magen-/GEJ-Karzinom HER2-negativ, Kombination mit Fluoropyrimidin/Platin (KN859)",
+  "status": "KI, ungeprüft"
  },
  "22159.22|Keytruda": {
   "hash": "0bcc9a2f20",
-  "short": "Biliäres Karzinom KN966",
-  "status": "automatisch"
+  "short": "1L biliäres Karzinom, Kombination mit Gemcitabin und Cisplatin (KN966)",
+  "status": "KI, ungeprüft"
  },
  "22159.23|Keytruda": {
   "hash": "b73bbaef04",
-  "short": "Triple-negatives Mammakarzinom (TNBC) neoadjuvant/adjuvant KN522",
-  "status": "automatisch"
+  "short": "TNBC früh (Hochrisiko), neoadjuvant mit Chemotherapie, danach adjuvant Monotherapie (KN522)",
+  "status": "KI, ungeprüft"
  },
  "22159.24|Keytruda": {
   "hash": "67d2e05cce",
-  "short": "Zervixkarzinom im FIGO 2014 Stadium III-IVA KNA18",
-  "status": "automatisch"
+  "short": "Zervixkarzinom FIGO III–IVA, Kombination mit Cisplatin-basierter Radiochemotherapie (KNA18)",
+  "status": "KI, ungeprüft"
  },
  "22159.25|Keytruda": {
   "hash": "0ab8d31687",
-  "short": "Nierenzellkarzinom (RCC) adjuvant KN564",
-  "status": "automatisch"
+  "short": "Nierenzellkarzinom klarzellig, adjuvant nach Nephrektomie (hohes Rezidivrisiko), Monotherapie (KN564)",
+  "status": "KI, ungeprüft"
  },
  "22159.26|Keytruda": {
   "hash": "1d93cc54b4",
-  "short": "NSCLC im Frühstadium, adjuvant KN091",
-  "status": "automatisch"
+  "short": "NSCLC Stadium IB–IIIA, adjuvant nach Resektion und Chemotherapie, Monotherapie (KN091)",
+  "status": "KI, ungeprüft"
  },
  "22161.01|Retsevmo": {
   "hash": "e4999cbfa8",
@@ -3306,17 +3311,17 @@
  },
  "22210.01|Junod": {
   "hash": "076d069358",
-  "short": "Behandlung der Osteoporose bei postmenopausalen Frauen (Reduktion um mehr als 2,5 Standard-Abweichungen bei der Osteodensitometrie oder bei Fraktur). …",
-  "status": "automatisch"
+  "short": "Osteoporose; Knochenschutz unter Aromatasehemmer (Mamma-Ca) bzw. Hormonablation (Prostata-Ca)",
+  "status": "KI, ungeprüft"
  },
  "22212.01|Paclitaxel-Albumin Zentiva Parenteral": {
   "hash": "1992b28cf3",
-  "short": "Adenokarzinom des Pankreas",
-  "status": "automatisch"
+  "short": "1L Pankreas-Adenokarzinom, lokal fortgeschritten/metastasiert, Kombination mit Gemcitabin",
+  "status": "KI, ungeprüft"
  },
  "22212.02|Paclitaxel-Albumin Zentiva Parenteral": {
   "hash": "ec993463cc",
-  "short": "Behandlung des metastasierenden Mammakarzinoms Nach vorgängiger Kostengutsprache durch den Krankenversicherer nach vorgängiger Konsultation des …",
-  "status": "automatisch"
+  "short": "Metastasiertes Mammakarzinom nach Chemotherapie (inkl. Anthrazyklin), Monotherapie",
+  "status": "KI, ungeprüft"
  }
 }

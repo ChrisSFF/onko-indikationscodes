@@ -81,7 +81,8 @@ details.changes summary{cursor:pointer;padding:12px 0;font-weight:600}
 .chg{font-size:13.5px;padding:2px 0 10px}
 .tag{display:inline-block;font-size:11.5px;font-weight:600;border-radius:4px;padding:1px 6px;margin-right:6px}
 .tag.new{background:var(--new-soft);color:var(--new)} .tag.chgd{background:var(--accent-soft);color:var(--accent)}
-.tag.del{background:var(--del-soft);color:var(--del)}
+.tag.del{background:var(--del-soft);color:var(--del)} .tag.ext{background:var(--warn-soft);color:var(--warn)}
+.tag.sm{font-size:10px;line-height:1.4;padding:0 5px;margin:4px 0 0 6px;vertical-align:1px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin:0 0 12px;overflow:hidden}
 .card h2{font-size:17px;margin:0;line-height:1.3}
 .card .head{padding:12px 14px 10px;border-bottom:1px solid var(--line)}
@@ -167,7 +168,7 @@ footer a{color:var(--accent)}
 
   function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-  function norm(s){ return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+  function norm(s){ return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
   function fmtDate(d){ if(!d) return ""; var p = d.split("-"); return p.length === 3 ? p[2]+"."+p[1]+"."+p[0] : d; }
   function hl(text, terms){
     var out = esc(text);
@@ -186,7 +187,20 @@ footer a{color:var(--accent)}
       .then(function(r){ DATA = r[0]; META = r[1]; CHANGES = r[2]; });
   }
 
+  // Labels "neu"/"geändert" in der Liste: nur für die letzte Aktualisierung und höchstens 31 Tage lang
+  var LABELS = {};
+  function buildLabels(){
+    var h = (CHANGES || [])[0];
+    if (!h || !h.date) return;
+    var age = (Date.now() - new Date(h.date + "T00:00:00").getTime()) / 864e5;
+    if (!(age >= 0 && age <= 31)) return;
+    (h.extended || []).forEach(function(r){ LABELS[r.code] = ["ext", "verlängert"]; });
+    (h.changed || []).forEach(function(r){ LABELS[r.code] = ["chgd", "geändert"]; });
+    (h.added || []).forEach(function(r){ LABELS[r.code] = ["new", "neu"]; });
+  }
+
   function init(){
+    buildLabels();
     DATA.forEach(function(r){
       r._s = norm([r.brand, r.substance, r.code, r.short, r.text, r.atc, (r.products||[]).join(" ")].join(" "));
     });
@@ -208,11 +222,13 @@ footer a{color:var(--accent)}
   function renderChanges(){
     var h = (CHANGES || [])[0];
     if (!h) return;
-    var n = h.added.length + h.changed.length + h.removed.length;
+    var ext = h.extended || [];
+    var n = h.added.length + h.changed.length + ext.length + h.removed.length;
     var onko = function(r){ return !!r.group; };
     var items = [].concat(
       h.added.filter(onko).map(function(r){ return ["new","neu",r]; }),
       h.changed.filter(onko).map(function(r){ return ["chgd","geändert",r]; }),
+      ext.filter(onko).map(function(r){ return ["ext","verlängert",r]; }),
       h.removed.filter(onko).map(function(r){ return ["del","entfernt",r]; }));
     var html = '<details class="changes"><summary>Änderungen seit letzter Aktualisierung (' + esc(fmtDate(h.date)) + '): ' +
       items.length + ' Onko/Häma' + (n !== items.length ? ', ' + n + ' gesamt' : '') + '</summary><div class="chg">';
@@ -258,8 +274,11 @@ footer a{color:var(--accent)}
       list.forEach(function(r){
         var flag = r.short_status === "geprüft" ? '<span class="ok" title="Kurztext fachlich geprüft">✓ geprüft</span>' : "";
         var valid = (r.start ? "gültig ab " + fmtDate(r.start) : "") + (r.end ? " · befristet bis " + fmtDate(r.end) : "");
+        var lb = LABELS[r.code];
+        var tag = lb ? '<span class="tag sm ' + lb[0] + '" title="' + ({"new":"Neu","chgd":"Limitationstext geändert","ext":"Befristung verlängert"})[lb[0]] +
+          ' seit der Aktualisierung vom ' + esc(fmtDate(CHANGES[0].date)) + '">' + lb[1] + '</span>' : '';
         html += '<tr><td class="code"><div class="codev">' + hl(r.code, rawTerms) + '</div>' +
-          '<button class="copy" type="button" data-code="' + esc(r.code) + '" data-brand="' + esc(b) + '">kopieren</button></td>' +
+          '<button class="copy" type="button" data-code="' + esc(r.code) + '" data-brand="' + esc(b) + '">kopieren</button>' + tag + '</td>' +
           '<td><p class="short">' + hl(r.short, rawTerms) + flag + '</p>' +
           (valid ? '<div class="valid">' + esc(valid) + '</div>' : '') +
           '<details class="more" data-code="' + esc(r.code) + '" data-brand="' + esc(b) + '"><summary>Limitationstext BAG</summary><div class="full">' + esc(r.text) + '</div></details></td></tr>';

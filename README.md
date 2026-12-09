@@ -29,9 +29,13 @@ angepasst werden; alle übrigen Präparate mit Code bleiben auf der Webseite unt
 
 ## Aktualisierung
 
-Eine GitHub Action (`.github/workflows/update.yml`) lädt am 2. jedes Monats die aktuelle SL,
-erstellt Liste, Excel und Änderungsübersicht neu und veröffentlicht sie. Manuell auslösbar
-unter *Actions → Monatliche Aktualisierung → Run workflow*.
+Eine GitHub Action (`.github/workflows/update.yml`) prüft am 1. und 2. jedes Monats viermal (alle 12 Stunden) die aktuelle SL,
+erstellt Liste, Excel und Änderungsübersicht neu und veröffentlicht sie. Läufe ohne Änderung in den BAG-Daten
+schreiben nichts. Ein zweiter Lauf im selben Monat ergänzt die Änderungsübersicht des Monats. Neue, geänderte
+(Limitationstext) und verlängerte (nur Befristung) Codes tragen in der Liste 31 Tage lang ein kleines Label. Liefert das BAG einen offensichtlich
+unvollständigen Export (über 10 % weniger Codes), bricht der Lauf ab und die Seite bleibt unverändert. Manuell auslösbar
+unter *Actions → Monatliche Aktualisierung → Run workflow*. Am 15. jedes Monats macht die Action
+zudem einen leeren Commit, damit GitHub die geplanten Läufe nicht nach 60 Tagen ohne Aktivität pausiert.
 
 Optional: Mit einem Repository-Secret `ANTHROPIC_API_KEY` werden Kurztexte für neue Codes
 mit Claude erstellt (Kosten: wenige Rappen pro Monat). Ohne Schlüssel wird automatisch gekürzt.
@@ -41,6 +45,14 @@ mit Claude erstellt (Kosten: wenige Rappen pro Monat). Ohne Schlüssel wird auto
 In `data/shorttexts.json` beim betreffenden Eintrag `"status": "geprüft"` setzen (und den
 Kurztext bei Bedarf anpassen). Geprüfte Texte bleiben erhalten, solange das BAG den
 Limitationstext nicht ändert, und erscheinen auf der Webseite mit ✓.
+
+Neue oder verbesserte Kurztexte (noch ungeprüft) kommen in `data/shorttexts_by_text.json` oder
+`data/shorttexts_by_text_ergaenzungen.json`
+(Schlüssel = `hash` des Limitationstexts aus `docs/data/codes.json`).
+
+Damit geänderte Kurztexte auf der Webseite erscheinen, unter *Actions → Monatliche Aktualisierung →
+Run workflow* den Modus „Nur Kurztexte anwenden (ohne neues Datum)“ wählen. Dabei werden keine
+BAG-Daten geladen; Datum, Änderungsübersicht und Labels bleiben unverändert.
 
 ## Lokal ausführen
 

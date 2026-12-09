@@ -1,19 +1,49 @@
 name: Monatliche Aktualisierung
 
+# Das BAG veröffentlicht die neue SL jeweils auf den 1. des Monats. Wir prüfen deshalb
+# kurz nach Mitternacht (UTC) am 1. und danach alle 12 Stunden bis am 2. abends.
+# Läufe ohne Änderung in den BAG-Daten schreiben nichts (kein neues Datum, keine Labels).
 on:
   schedule:
-    # 2. Tag jedes Monats, 05:17 UTC (die SL wird jeweils auf den 1. aktualisiert)
-    - cron: "17 5 2 * *"
-  workflow_dispatch: {}
-  push:
-    branches: [main]
-    paths: ["scripts/**", "data/shorttexts_by_text.json", ".github/workflows/update.yml"]
+    - cron: "23 0 1 * *"    # 1., 01:23 Schweizer Zeit (Winter)
+    - cron: "23 12 1 * *"   # 1., 13:23 – zweite Prüfung
+    - cron: "23 0 2 * *"    # 2., 01:23 – dritte Prüfung
+    - cron: "23 12 2 * *"   # 2., 13:23 – letzte Prüfung
+    - cron: "41 6 15 * *"   # 15. – Keep-alive (siehe unten)
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "Was soll laufen?"
+        type: choice
+        default: "BAG-Daten prüfen"
+        options:
+          - "BAG-Daten prüfen"
+          - "Nur Kurztexte anwenden (ohne neues Datum)"
 
 permissions:
   contents: write
 
+concurrency:
+  group: sl-update
+  cancel-in-progress: false
+
 jobs:
+  # GitHub pausiert geplante Abläufe in öffentlichen Repositories nach 60 Tagen ohne Commit.
+  # Ein leerer Commit am 15. jedes Monats verhindert das, auch wenn sich die SL nicht ändert.
+  keepalive:
+    if: github.event.schedule == '41 6 15 * *'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leerer Commit
+        run: |
+          git config user.name "onko-codes-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git commit --allow-empty -m "Keep-alive $(date -u +%Y-%m) [skip ci]"
+          git push
+
   update:
+    if: github.event.schedule != '41 6 15 * *'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -30,9 +60,17 @@ jobs:
         env:
           # optional: macht Kurztexte für neue Codes mit Claude (sonst automatische Kürzung)
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python scripts/build.py
+          MODUS: ${{ github.event.inputs.modus }}
+        run: |
+          if [ "$MODUS" = "Nur Kurztexte anwenden (ohne neues Datum)" ]; then
+            python scripts/build.py --nur-kurztexte
+          else
+            python scripts/build.py
+          fi
 
       - name: Änderungen speichern
+        env:
+          MODUS: ${{ github.event.inputs.modus }}
         run: |
           git config user.name "onko-codes-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -40,6 +78,10 @@ jobs:
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
-            git commit -m "Aktualisierung BAG-SL $(date -u +%Y-%m-%d)"
+            if [ "$MODUS" = "Nur Kurztexte anwenden (ohne neues Datum)" ]; then
+              git commit -m "Kurztexte aktualisiert"
+            else
+              git commit -m "Aktualisierung BAG-SL $(date -u +%Y-%m-%d)"
+            fi
             git push
           fi

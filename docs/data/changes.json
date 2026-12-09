@@ -17,7 +17,7 @@
    {
     "code": "21692.03",
     "brand": "Alhemo",
-    "short": "Patienten mit schwerer Hämophilie B ohne Hemmkörper",
+    "short": "Schwere Hämophilie B ohne Hemmkörper, Routineprophylaxe (ab 12 Jahren)",
     "group": "Hämatologie – Hämostatika / Gerinnungsfaktoren"
    },
    {
@@ -35,7 +35,7 @@
    {
     "code": "21651.05",
     "brand": "Calquence",
-    "short": "1L chronisch lymphatische Leukämie, uIGHV (CLL, Kombinationstherapie)",
+    "short": "1L CLL mit unmutiertem IGHV, Kombination mit Venetoclax",
     "group": "Onkologie – Antineoplastika"
    },
    {
@@ -71,7 +71,7 @@
    {
     "code": "21781.01",
     "brand": "Ebvallo Injektionsdispersion",
-    "short": "EBVALLO wird vergütet als Monotherapie für die",
+    "short": "R/R EBV-positive PTLD nach Vortherapie mit Rituximab, Monotherapie (ab 2 Jahren)",
     "group": "Onkologie – Antineoplastika"
    },
    {
@@ -89,73 +89,73 @@
    {
     "code": "22029.01",
     "brand": "Hetronifly",
-    "short": "SCLC HETRONIFLY ist vergütet in Kombination mit Carboplatin und Etoposid für die Erstlinientherapie von Patienten mit fortgeschrittenem kleinzelligem …",
+    "short": "1L kleinzelliges Lungenkarzinom (ES-SCLC), Kombination mit Carboplatin und Etoposid",
     "group": "Onkologie – Antineoplastika"
    },
    {
     "code": "22210.01",
     "brand": "Junod",
-    "short": "Behandlung der Osteoporose bei postmenopausalen Frauen (Reduktion um mehr als 2,5 Standard-Abweichungen bei der Osteodensitometrie oder bei Fraktur). …",
+    "short": "Osteoporose; Knochenschutz unter Aromatasehemmer (Mamma-Ca) bzw. Hormonablation (Prostata-Ca)",
     "group": "Onkologie – Supportiv (Denosumab)"
    },
    {
     "code": "21398.17",
     "brand": "Lenalidomid Accord",
-    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
     "group": "Hämatologie – Immunmodulatoren (IMiDs)"
    },
    {
     "code": "21377.17",
     "brand": "Lenalidomid BMS",
-    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
     "group": "Hämatologie – Immunmodulatoren (IMiDs)"
    },
    {
     "code": "21420.17",
     "brand": "Lenalidomid Devatis",
-    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
     "group": "Hämatologie – Immunmodulatoren (IMiDs)"
    },
    {
     "code": "21312.17",
     "brand": "Lenalidomid Sandoz",
-    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
     "group": "Hämatologie – Immunmodulatoren (IMiDs)"
    },
    {
     "code": "21384.17",
     "brand": "Lenalidomid Spirig HC",
-    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
     "group": "Hämatologie – Immunmodulatoren (IMiDs)"
    },
    {
     "code": "21626.17",
     "brand": "Lenalidomid Viatris",
-    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
     "group": "Hämatologie – Immunmodulatoren (IMiDs)"
    },
    {
     "code": "21381.17",
     "brand": "Lenalidomid Zentiva",
-    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
     "group": "Hämatologie – Immunmodulatoren (IMiDs)"
    },
    {
     "code": "21379.17",
     "brand": "Lenalidomid-Teva",
-    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
     "group": "Hämatologie – Immunmodulatoren (IMiDs)"
    },
    {
     "code": "17079.04",
     "brand": "MabThera",
-    "short": "Kombination",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Lenalidomid",
     "group": "Onkologie – Antineoplastika"
    },
    {
     "code": "21401.02",
     "brand": "Minjuvi",
-    "short": "2L+ Follikuläres Lymphom (FL) in Kombination mit Lenalidomid und Rituximab intravenös",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Lenalidomid und Rituximab",
     "group": "Onkologie – Antineoplastika"
    },
    {
@@ -173,13 +173,13 @@
    {
     "code": "22212.01",
     "brand": "Paclitaxel-Albumin Zentiva Parenteral",
-    "short": "Adenokarzinom des Pankreas",
+    "short": "1L Pankreas-Adenokarzinom, lokal fortgeschritten/metastasiert, Kombination mit Gemcitabin",
     "group": "Onkologie – Antineoplastika"
    },
    {
     "code": "22212.02",
     "brand": "Paclitaxel-Albumin Zentiva Parenteral",
-    "short": "Behandlung des metastasierenden Mammakarzinoms Nach vorgängiger Kostengutsprache durch den Krankenversicherer nach vorgängiger Konsultation des …",
+    "short": "Metastasiertes Mammakarzinom nach Chemotherapie (inkl. Anthrazyklin), Monotherapie",
     "group": "Onkologie – Antineoplastika"
    },
    {
@@ -233,19 +233,19 @@
    {
     "code": "18541.17",
     "brand": "Revlimid",
-    "short": "In Kombination mit Tafasitamab und Rituximab",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Rituximab",
     "group": "Hämatologie – Immunmodulatoren (IMiDs)"
    },
    {
     "code": "20820.04",
     "brand": "Rixathon",
-    "short": "Kombination",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Lenalidomid",
     "group": "Onkologie – Antineoplastika"
    },
    {
     "code": "21862.04",
     "brand": "Ruxience",
-    "short": "Kombination",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Lenalidomid",
     "group": "Onkologie – Antineoplastika"
    },
    {
@@ -329,7 +329,7 @@
    {
     "code": "20815.04",
     "brand": "Truxima",
-    "short": "Kombination",
+    "short": "R/R follikuläres Lymphom (Grad 1–3a), ab 2. Linie, Kombination mit Tafasitamab und Lenalidomid",
     "group": "Onkologie – Antineoplastika"
    },
    {
@@ -501,43 +501,17 @@
     "group": null
    }
   ],
-  "removed": [
-   {
-    "code": "21437.01",
-    "brand": "Tavneos",
-    "short": "ANCA-assoziierte Vaskulitis (schwer, aktiv), ergänzend zu Standardtherapie, max. 12 Monate",
-    "group": "Hämatologie – Komplementinhibitoren"
-   }
-  ],
   "changed": [
-   {
-    "code": "19989.01",
-    "brand": "Adcetris",
-    "short": "Hodgkin-Lymphom Stadium IV, unbehandelt, Kombination mit Chemotherapie",
-    "group": "Onkologie – Antineoplastika"
-   },
-   {
-    "code": "19989.03",
-    "brand": "Adcetris",
-    "short": "PTCL CD30+, unbehandelt, Kombination mit Chemotherapie (CHP)",
-    "group": "Onkologie – Antineoplastika"
-   },
-   {
-    "code": "19989.05",
-    "brand": "Adcetris",
-    "short": "Kutane T-Zell-Lymphome (CTCL) CD30+, Monotherapie",
-    "group": "Onkologie – Antineoplastika"
-   },
    {
     "code": "21692.01",
     "brand": "Alhemo",
-    "short": "Patienten mit Hämophilie A mit Hemmkörpern",
+    "short": "Hämophilie A mit FVIII-Hemmkörpern, Prophylaxe (ab 12 Jahren)",
     "group": "Hämatologie – Hämostatika / Gerinnungsfaktoren"
    },
    {
     "code": "21692.02",
     "brand": "Alhemo",
-    "short": "Patienten mit Hämophilie B mit Hemmkörpern",
+    "short": "Hämophilie B mit FIX-Hemmkörpern, Prophylaxe (ab 12 Jahren)",
     "group": "Hämatologie – Hämostatika / Gerinnungsfaktoren"
    },
    {
@@ -549,44 +523,32 @@
    {
     "code": "18082.03",
     "brand": "Avastin",
-    "short": "Nierenzellkarzinom",
+    "short": "1L Nierenzellkarzinom nach Nephrektomie, Kombination mit Interferon alfa-2a",
     "group": "Onkologie – Antineoplastika"
    },
    {
     "code": "18082.04",
     "brand": "Avastin",
-    "short": "Mammakarzinom",
+    "short": "1L Mammakarzinom HER2-negativ, lokal rezidivierend/metastasiert, Kombination mit Paclitaxel",
     "group": "Onkologie – Antineoplastika"
    },
    {
     "code": "21338.01",
     "brand": "Enhertu",
-    "short": "HER2-positiver Brustkrebs",
+    "short": "Mammakarzinom HER2-positiv, inoperabel/metastasiert, nach ≥1 Anti-HER2-Regime, Monotherapie",
     "group": "Onkologie – Antineoplastika"
    },
    {
     "code": "21338.02",
     "brand": "Enhertu",
-    "short": "HER2-positiver Brustkrebs (3L+)",
+    "short": "Mammakarzinom HER2-positiv, inoperabel/metastasiert, nach ≥2 Anti-HER2-Regimes, Monotherapie",
     "group": "Onkologie – Antineoplastika"
    },
    {
     "code": "21338.03",
     "brand": "Enhertu",
-    "short": "HER2-niedrig-exprimierender Brustkrebs (HER2-low Breast Cancer)",
+    "short": "Mammakarzinom HER2-low (IHC 1+ oder 2+/ISH−), inoperabel/metastasiert, nach Chemotherapie, Monotherapie",
     "group": "Onkologie – Antineoplastika"
-   },
-   {
-    "code": "21338.XX",
-    "brand": "Enhertu",
-    "short": "Nur nach vorgängiger Kostengutsprache durch den Krankenversicherer nach vorheriger Konsultation des Vertrauensarztes. Nur bis zur Progression der Krankheit …",
-    "group": "Onkologie – Antineoplastika"
-   },
-   {
-    "code": "21174.01",
-    "brand": "Givlaari",
-    "short": "Zur Therapie von Erwachsenen mit einer akuten hepatischen Porphyrie (AHP), die • innerhalb der letzten 12 Monate klinisch bestätigt mindestens 4 (vier) …",
-    "group": null
    },
    {
     "code": "21442.01",
@@ -597,37 +559,19 @@
    {
     "code": "20791.01",
     "brand": "Imfinzi",
-    "short": "Nicht-kleinzelliges Lungenkarzinom (NSCLC)",
+    "short": "NSCLC Stadium III, nicht resezierbar, Konsolidierung nach Radiochemotherapie, Monotherapie",
     "group": "Onkologie – Antineoplastika"
    },
    {
     "code": "20791.02",
     "brand": "Imfinzi",
-    "short": "Kleinzelliges Lungenkarzinom (ES-SCLC) Als Erstlinienbehandlung in Kombination mit Etoposid und entweder Carboplatin oder Cisplatin von Patienten mit …",
+    "short": "1L kleinzelliges Lungenkarzinom (ES-SCLC), Kombination mit Etoposid und Carbo-/Cisplatin",
     "group": "Onkologie – Antineoplastika"
    },
    {
     "code": "17079.03",
     "brand": "MabThera",
-    "short": "Kombination MABTHERA mit POLIVY und Bendamustin bei rezidiviertem oder refraktärem diffusem grosszelligem B-Zell-Lymphom (DLBCL)",
-    "group": "Onkologie – Antineoplastika"
-   },
-   {
-    "code": "20484.01",
-    "brand": "Mekinist",
-    "short": "Melanom inoperabel/metastasiert BRAF-V600, Kombination Dabrafenib + Trametinib",
-    "group": "Onkologie – Antineoplastika"
-   },
-   {
-    "code": "20484.02",
-    "brand": "Mekinist",
-    "short": "Melanom BRAF-V600 adjuvant nach Resektion, Kombination Dabrafenib + Trametinib",
-    "group": "Onkologie – Antineoplastika"
-   },
-   {
-    "code": "20484.03",
-    "brand": "Mekinist",
-    "short": "NSCLC metastasiert BRAF-V600, Kombination Dabrafenib + Trametinib",
+    "short": "DLBCL R/R ohne SZT-Option, Kombination mit Polatuzumab vedotin und Bendamustin",
     "group": "Onkologie – Antineoplastika"
    },
    {
@@ -643,21 +587,15 @@
     "group": null
    },
    {
-    "code": "21521.01",
-    "brand": "Qinlock",
-    "short": "GIST fortgeschritten nach Imatinib, Sunitinib und Regorafenib",
-    "group": "Onkologie – Antineoplastika"
-   },
-   {
     "code": "21183.01",
     "brand": "Rozlytrek",
-    "short": "Solide Tumoren",
+    "short": "Solide Tumoren mit NTRK-Genfusion, metastasiert/inoperabel (ab 12 Jahren), Monotherapie",
     "group": "Onkologie – Antineoplastika"
    },
    {
     "code": "21183.02",
     "brand": "Rozlytrek",
-    "short": "Nicht-kleinzelliges Bronchialkarzinom (NSCLC)",
+    "short": "NSCLC ROS1-positiv, metastasiert, Monotherapie",
     "group": "Onkologie – Antineoplastika"
    },
    {
@@ -671,36 +609,6 @@
     "brand": "Steqeyma",
     "short": "Morbus Crohn",
     "group": null
-   },
-   {
-    "code": "20115.01",
-    "brand": "Tafinlar",
-    "short": "Melanom inoperabel/metastasiert BRAF-V600, Kombination Dabrafenib + Trametinib",
-    "group": "Onkologie – Antineoplastika"
-   },
-   {
-    "code": "20115.02",
-    "brand": "Tafinlar",
-    "short": "Melanom BRAF-V600 adjuvant nach Resektion, Kombination Dabrafenib + Trametinib",
-    "group": "Onkologie – Antineoplastika"
-   },
-   {
-    "code": "20115.03",
-    "brand": "Tafinlar",
-    "short": "NSCLC metastasiert BRAF-V600, Kombination Dabrafenib + Trametinib",
-    "group": "Onkologie – Antineoplastika"
-   },
-   {
-    "code": "21290.01",
-    "brand": "Trodelvy",
-    "short": "Triple-negatives Mammakarzinom (TNBC)",
-    "group": "Onkologie – Antineoplastika"
-   },
-   {
-    "code": "21290.02",
-    "brand": "Trodelvy",
-    "short": "HR+/HER2- Mammakarzinom",
-    "group": "Onkologie – Antineoplastika"
    },
    {
     "code": "22088.03",
@@ -733,12 +641,6 @@
     "group": null
    },
    {
-    "code": "21783.01",
-    "brand": "Winrevair",
-    "short": "Wird zur",
-    "group": null
-   },
-   {
     "code": "21480.01",
     "brand": "Yuflyma",
     "short": "Aktive rheumatoide Arthritis",
@@ -755,6 +657,106 @@
     "brand": "Yuflyma",
     "short": "Die 20mg",
     "group": null
+   }
+  ],
+  "extended": [
+   {
+    "code": "19989.01",
+    "brand": "Adcetris",
+    "short": "Hodgkin-Lymphom Stadium IV, unbehandelt, Kombination mit Chemotherapie",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "19989.03",
+    "brand": "Adcetris",
+    "short": "PTCL CD30+, unbehandelt, Kombination mit Chemotherapie (CHP)",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "19989.05",
+    "brand": "Adcetris",
+    "short": "Kutane T-Zell-Lymphome (CTCL) CD30+, Monotherapie",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21338.XX",
+    "brand": "Enhertu",
+    "short": "Nur nach vorgängiger Kostengutsprache durch den Krankenversicherer nach vorheriger Konsultation des Vertrauensarztes. Nur bis zur Progression der Krankheit …",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21174.01",
+    "brand": "Givlaari",
+    "short": "Zur Therapie von Erwachsenen mit einer akuten hepatischen Porphyrie (AHP), die • innerhalb der letzten 12 Monate klinisch bestätigt mindestens 4 (vier) …",
+    "group": null
+   },
+   {
+    "code": "20484.01",
+    "brand": "Mekinist",
+    "short": "Melanom inoperabel/metastasiert BRAF-V600, Kombination Dabrafenib + Trametinib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20484.02",
+    "brand": "Mekinist",
+    "short": "Melanom BRAF-V600 adjuvant nach Resektion, Kombination Dabrafenib + Trametinib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20484.03",
+    "brand": "Mekinist",
+    "short": "NSCLC metastasiert BRAF-V600, Kombination Dabrafenib + Trametinib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21521.01",
+    "brand": "Qinlock",
+    "short": "GIST fortgeschritten nach Imatinib, Sunitinib und Regorafenib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20115.01",
+    "brand": "Tafinlar",
+    "short": "Melanom inoperabel/metastasiert BRAF-V600, Kombination Dabrafenib + Trametinib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20115.02",
+    "brand": "Tafinlar",
+    "short": "Melanom BRAF-V600 adjuvant nach Resektion, Kombination Dabrafenib + Trametinib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "20115.03",
+    "brand": "Tafinlar",
+    "short": "NSCLC metastasiert BRAF-V600, Kombination Dabrafenib + Trametinib",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21290.01",
+    "brand": "Trodelvy",
+    "short": "TNBC fortgeschritten/metastasiert nach ≥2 Vortherapien, Monotherapie",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21290.02",
+    "brand": "Trodelvy",
+    "short": "Mammakarzinom HR+/HER2− metastasiert nach CDK4/6-Inhibitor und ≥2 Chemotherapielinien, Monotherapie",
+    "group": "Onkologie – Antineoplastika"
+   },
+   {
+    "code": "21783.01",
+    "brand": "Winrevair",
+    "short": "Wird zur",
+    "group": null
+   }
+  ],
+  "removed": [
+   {
+    "code": "21437.01",
+    "brand": "Tavneos",
+    "short": "ANCA-assoziierte Vaskulitis (schwer, aktiv), ergänzend zu Standardtherapie, max. 12 Monate",
+    "group": "Hämatologie – Komplementinhibitoren"
    }
   ]
  }

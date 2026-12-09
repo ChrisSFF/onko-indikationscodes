@@ -28,6 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCS_DATA = ROOT / "docs" / "data"
 SHORT_CACHE = ROOT / "data" / "shorttexts.json"
 SHORT_MANUAL = ROOT / "data" / "shorttexts_by_text.json"  # {text hash: short text}
+# weitere Dateien data/shorttexts_by_text_*.json werden zusätzlich gelesen
 XLSX_PATH = ROOT / "docs" / "Indikationscodes_Onkologie_Haematologie.xlsx"
 
 CODE_RE = re.compile(r"^\d{5}\.\d{2}$")
@@ -276,6 +277,8 @@ def claude_short(items):
 def apply_short_texts(rows):
     cache = json.loads(SHORT_CACHE.read_text()) if SHORT_CACHE.exists() else {}
     manual = json.loads(SHORT_MANUAL.read_text()) if SHORT_MANUAL.exists() else {}
+    for extra in sorted(SHORT_MANUAL.parent.glob("shorttexts_by_text_*.json")):
+        manual.update(json.loads(extra.read_text()))
     todo = []
     for r in rows:
         k = f"{r['code']}|{r['brand']}"
@@ -314,12 +317,43 @@ def diff(old_rows, new_rows):
     new = {key(r): r for r in new_rows}
     added = [new[k] for k in new if k not in old]
     removed = [old[k] for k in old if k not in new]
-    changed = [new[k] for k in new if k in old and (
-        new[k]["hash"] != old[k]["hash"] or new[k]["end"] != old[k]["end"])]
+    # geändert = Limitationstext anders; verlängert = nur die Befristung hat sich geändert
+    changed = [new[k] for k in new if k in old and new[k]["hash"] != old[k]["hash"]]
+    extended = [new[k] for k in new if k in old and new[k]["hash"] == old[k]["hash"]
+                and new[k]["end"] != old[k]["end"]]
     slim = lambda r: {"code": r["code"], "brand": r["brand"], "short": r.get("short", ""),
                       "group": r["group"]}
     return {"added": [slim(r) for r in added], "removed": [slim(r) for r in removed],
-            "changed": [slim(r) for r in changed]}
+            "changed": [slim(r) for r in changed], "extended": [slim(r) for r in extended]}
+
+
+def merge_changes(prev, ch):
+    """Combine two change sets of the same month. Latest state of a code wins;
+    a code added and removed again within the month drops out."""
+    kinds = ("added", "changed", "extended", "removed")
+    state = {}
+    for kind in kinds:
+        for r in prev.get(kind, []):
+            state[r["code"]] = (kind, r)
+    for kind in kinds:
+        for r in ch.get(kind, []):
+            before = state.get(r["code"], (None,))[0]
+            if before == "added" and kind == "removed":
+                state.pop(r["code"])
+            elif before == "added" and kind in ("changed", "extended"):
+                state[r["code"]] = ("added", r)
+            elif before == "changed" and kind == "extended":
+                state[r["code"]] = ("changed", r)
+            elif before == "removed" and kind == "added":
+                state[r["code"]] = ("changed", r)
+            else:
+                state[r["code"]] = (kind, r)
+    out = {"date": prev["date"], **{k: [] for k in kinds}}
+    for kind, r in state.values():
+        out[kind].append(r)
+    for kind in kinds:
+        out[kind].sort(key=lambda r: (r["brand"], r["code"]))
+    return out
 
 
 # ---------------------------------------------------------------- excel
@@ -366,7 +400,8 @@ def write_xlsx(rows, changes, meta):
 
     ws = wb.create_sheet("Änderungen")
     ws.append(["Art", "Präparat", "Indikationscode", "Kurztext"])
-    for kind, label in (("added", "neu"), ("changed", "geändert"), ("removed", "entfernt")):
+    for kind, label in (("added", "neu"), ("changed", "geändert"), ("extended", "verlängert"),
+                        ("removed", "entfernt")):
         for r in changes.get(kind, []):
             ws.append([label, r["brand"], r["code"], r["short"]])
     for i, w in enumerate((10, 18, 15, 80), 1):
@@ -388,11 +423,42 @@ def write_xlsx(rows, changes, meta):
     wb.save(XLSX_PATH)
 
 
+def refresh_short_texts():
+    """Apply edited/checked short texts to the published list without touching the SL data:
+    no download, no new date, change history and labels stay as they are."""
+    codes_path = DOCS_DATA / "codes.json"
+    history_path = DOCS_DATA / "changes.json"
+    rows = json.loads(codes_path.read_text())
+    before = json.dumps(rows, ensure_ascii=False)
+    rows = apply_short_texts(rows)
+    if json.dumps(rows, ensure_ascii=False) == before:
+        print("Kurztexte unverändert. Nichts zu tun.")
+        return
+    by_code = {}
+    for r in rows:
+        by_code.setdefault(r["code"], r)
+    history = json.loads(history_path.read_text()) if history_path.exists() else []
+    for entry in history:
+        for kind in ("added", "changed", "extended"):
+            for c in entry.get(kind, []):
+                if c["code"] in by_code:
+                    c["short"] = by_code[c["code"]]["short"]
+    meta = json.loads((DOCS_DATA / "meta.json").read_text())
+    codes_path.write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")))
+    history_path.write_text(json.dumps(history, ensure_ascii=False, indent=1))
+    write_xlsx(rows, history[0] if history else {}, meta)
+    print("Kurztexte aktualisiert.")
+
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", type=Path)
+    ap.add_argument("--nur-kurztexte", action="store_true",
+                    help="nur Kurztexte neu anwenden (ohne BAG-Download, ohne neues Datum)")
     args = ap.parse_args()
+    if args.nur_kurztexte:
+        return refresh_short_texts()
 
     src = args.input or download(ROOT / "sl-de.ndjson")
     rows = merge_rows(parse_file(src))
@@ -401,11 +467,29 @@ def main():
     DOCS_DATA.mkdir(parents=True, exist_ok=True)
     codes_path = DOCS_DATA / "codes.json"
     old = json.loads(codes_path.read_text()) if codes_path.exists() else []
-    ch = diff(old, rows) if old else {"added": [], "removed": [], "changed": []}
+    old_meta_path = DOCS_DATA / "meta.json"
+    old_meta = json.loads(old_meta_path.read_text()) if old_meta_path.exists() else {}
+
+    # Plausibilitätsprüfung: ein abgebrochener oder fehlerhafter BAG-Export darf die Liste
+    # nicht leeren. Der Lauf schlägt dann fehl (GitHub meldet das per E-Mail), die Seite bleibt.
+    n_new = len({r["code"] for r in rows if r["specific"]})
+    n_old = len({r["code"] for r in old if r.get("specific")})
+    if n_new < 300 or (n_old and n_new < 0.9 * n_old):
+        sys.exit(f"Abbruch: nur {n_new} Codes im BAG-Export (bisher {n_old}). Nichts veröffentlicht.")
+
+    # Keine Änderung gegenüber der veröffentlichten Liste: nichts schreiben, kein neues Datum.
+    # So können mehrere Prüfläufe pro Monat laufen, ohne die Seite anzufassen.
+    if old and rows == old:
+        print("Keine Änderung gegenüber der veröffentlichten Liste. Nichts zu tun.")
+        return
+
+    ch = diff(old, rows) if old else {"added": [], "removed": [], "changed": [], "extended": []}
+    sl_changed = any(ch.values()) or not old
 
     today = dt.date.today().isoformat()
     meta = {
-        "built": today,
+        # Datum nur weiterschalten, wenn sich die SL-Daten wirklich geändert haben
+        "built": today if sl_changed else old_meta.get("built", today),
         "source": BAG_URL,
         "codes_total": len({r["code"] for r in rows if r["specific"]}),
         "codes_onko": len({r["code"] for r in rows if r["group"] and r["specific"]}),
@@ -415,21 +499,26 @@ def main():
     history_path = DOCS_DATA / "changes.json"
     history = json.loads(history_path.read_text()) if history_path.exists() else []
     if any(ch.values()):
-        history.insert(0, {"date": today, **ch})
+        if history and history[0].get("date", "")[:7] == today[:7]:
+            # zweiter Lauf im selben Monat (z.B. BAG hat nachgeliefert): in den Monatseintrag einfügen
+            history[0] = merge_changes(history[0], ch)
+        else:
+            history.insert(0, {"date": today, **ch})
     history = history[:24]
+    month_ch = history[0] if history else {"added": [], "removed": [], "changed": [], "extended": []}
 
     codes_path.write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")))
     (DOCS_DATA / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     history_path.write_text(json.dumps(history, ensure_ascii=False, indent=1))
-    write_xlsx(rows, ch, meta)
+    write_xlsx(rows, month_ch, meta)
     (ROOT / "docs" / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        f'  <url><loc>https://onko.crystalventures.ch/</loc><lastmod>{today}</lastmod>'
+        f'  <url><loc>https://onko.crystalventures.ch/</loc><lastmod>{meta["built"]}</lastmod>'
         '<changefreq>monthly</changefreq></url>\n'
         '</urlset>\n', encoding="utf-8")
     print(json.dumps(meta, ensure_ascii=False, indent=1))
-    print(f"changes: +{len(ch['added'])} ~{len(ch['changed'])} -{len(ch['removed'])}")
+    print(f"changes: +{len(ch['added'])} ~{len(ch['changed'])} >{len(ch['extended'])} -{len(ch['removed'])}")
 
 
 if __name__ == "__main__":

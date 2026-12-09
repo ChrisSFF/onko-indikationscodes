@@ -211,7 +211,7 @@ footer a{color:var(--accent)}
     });
     var m = META || {};
     $("stats").innerHTML =
-      "<span>Stand BAG-Daten: <b>" + esc(fmtDate(m.built)) + "</b></span>" +
+      "<span>Stand BAG-Daten: <b>" + esc(fmtDate(m.sl_stand || m.built)) + "</b></span>" +
       "<span><b>" + (m.codes_onko||0) + "</b> Codes Onko/Häma</span>" +
       "<span><b>" + (m.brands_onko||0) + "</b> Präparate</span>" +
       "<span><b>" + (m.codes_total||0) + "</b> Codes in der gesamten SL</span>";
@@ -230,7 +230,7 @@ footer a{color:var(--accent)}
       h.changed.filter(onko).map(function(r){ return ["chgd","geändert",r]; }),
       ext.filter(onko).map(function(r){ return ["ext","verlängert",r]; }),
       h.removed.filter(onko).map(function(r){ return ["del","entfernt",r]; }));
-    var html = '<details class="changes"><summary>Änderungen seit letzter Aktualisierung (' + esc(fmtDate(h.date)) + '): ' +
+    var html = '<details class="changes"><summary>Änderungen in der SL per ' + esc(fmtDate(h.sl_stand || h.date)) + ': ' +
       items.length + ' Onko/Häma' + (n !== items.length ? ', ' + n + ' gesamt' : '') + '</summary><div class="chg">';
     if (!items.length) html += "Keine Änderungen bei onkologischen/hämatologischen Präparaten.";
     items.forEach(function(it){
@@ -276,7 +276,7 @@ footer a{color:var(--accent)}
         var valid = (r.start ? "gültig ab " + fmtDate(r.start) : "") + (r.end ? " · befristet bis " + fmtDate(r.end) : "");
         var lb = LABELS[r.code];
         var tag = lb ? '<span class="tag sm ' + lb[0] + '" title="' + ({"new":"Neu","chgd":"Limitationstext geändert","ext":"Befristung verlängert"})[lb[0]] +
-          ' seit der Aktualisierung vom ' + esc(fmtDate(CHANGES[0].date)) + '">' + lb[1] + '</span>' : '';
+          ' in der SL per ' + esc(fmtDate(CHANGES[0].sl_stand || CHANGES[0].date)) + '">' + lb[1] + '</span>' : '';
         html += '<tr><td class="code"><div class="codev">' + hl(r.code, rawTerms) + '</div>' +
           '<button class="copy" type="button" data-code="' + esc(r.code) + '" data-brand="' + esc(b) + '">kopieren</button>' + tag + '</td>' +
           '<td><p class="short">' + hl(r.short, rawTerms) + flag + '</p>' +

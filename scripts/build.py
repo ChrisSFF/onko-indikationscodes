@@ -410,7 +410,8 @@ def write_xlsx(rows, changes, meta):
     ws = wb.create_sheet("Info")
     for line in [
         "Indikationscodes Onkologie / Hämatologie – Arbeitshilfe",
-        f"Stand der Daten: BAG Spezialitätenliste, abgerufen am {ch_date(meta['built'])}",
+        f"Stand der Daten: BAG Spezialitätenliste per {ch_date(meta.get('sl_stand') or meta['built'])}"
+        f" (abgerufen am {ch_date(meta['built'])})",
         "Quelle: BAG ePL, FHIR-Export (öffentlich, CC0). Verbindlich ist allein die "
         "Spezialitätenliste unter sl.bag.admin.ch.",
         "Kurztexte sind gekürzte Fassungen des BAG-Limitationstexts. Status 'automatisch' "
@@ -421,6 +422,13 @@ def write_xlsx(rows, changes, meta):
         ws.append([line])
     ws.column_dimensions["A"].width = 120
     wb.save(XLSX_PATH)
+
+
+def sl_stand(rows, today):
+    """Effective date of the SL edition in the data: the latest 'gültig ab' date up to today
+    (normally the 1st of the month). Independent of the day our job ran."""
+    starts = [r["start"] for r in rows if r.get("start") and r["start"] <= today]
+    return max(starts) if starts else today
 
 
 def refresh_short_texts():
@@ -490,6 +498,8 @@ def main():
     meta = {
         # Datum nur weiterschalten, wenn sich die SL-Daten wirklich geändert haben
         "built": today if sl_changed else old_meta.get("built", today),
+        # Stand der SL laut BAG (z.B. 2026-12-01), wird auf der Webseite angezeigt
+        "sl_stand": sl_stand(rows, today) if sl_changed else old_meta.get("sl_stand", sl_stand(rows, today)),
         "source": BAG_URL,
         "codes_total": len({r["code"] for r in rows if r["specific"]}),
         "codes_onko": len({r["code"] for r in rows if r["group"] and r["specific"]}),
@@ -502,8 +512,9 @@ def main():
         if history and history[0].get("date", "")[:7] == today[:7]:
             # zweiter Lauf im selben Monat (z.B. BAG hat nachgeliefert): in den Monatseintrag einfügen
             history[0] = merge_changes(history[0], ch)
+            history[0]["sl_stand"] = meta["sl_stand"]
         else:
-            history.insert(0, {"date": today, **ch})
+            history.insert(0, {"date": today, "sl_stand": meta["sl_stand"], **ch})
     history = history[:24]
     month_ch = history[0] if history else {"added": [], "removed": [], "changed": [], "extended": []}
 
